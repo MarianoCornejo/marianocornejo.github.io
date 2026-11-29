@@ -1,0 +1,484 @@
+{
+  "version": 3,
+  "concept": {
+    "register": {
+      "statement": "With every word unreadable, AbstraX Lab should be taken for a small precision workshop, a watchmaker's bench under a lamp, and feel engineered, hushed, warm-metal, exact",
+      "adjectives": [
+        "engineered",
+        "hushed",
+        "warm-metal",
+        "exact"
+      ],
+      "never": [
+        "offshore outsourcing body-shop",
+        "crypto or web3 launch",
+        "SaaS product landing",
+        "law firm"
+      ]
+    },
+    "fingerprint": {
+      "typefaces": [
+        "Mona Sans"
+      ],
+      "page": "#1D1C1A",
+      "accent": "#E5364F",
+      "imagery": "data"
+    },
+    "thesis": "AbstraX Lab is a watch movement seen through the caseback: every system is shown taken apart into its layers, AI is the jewel at the pivot, and the casing is warm graphite and paper, engraved, never glowing.",
+    "signature": [
+      "The exploded stack of four layers with numbered leaders (hero), echoed as a four-box layer index on work entries",
+      "The ruby jewel: a red dot that marks AI and only AI, plus the X of the wordmark"
+    ],
+    "rejected_defaults": [
+      "First median: navy page, violet-blue gradient headline 'Enterprise Software Solutions', two buttons, six emoji service cards, stat tiles (11+, 50+, 100%), tech-logo grid, Inter (the previous site)",
+      "Second median, Glow minimal / Dark technical: near-black #0B0B0B, neon violet or cyan glow, dot grid, Geist tight-tracked, gradient hairlines, a glowing orb or the red neon X with bloom, monospace everywhere"
+    ],
+    "directions": [
+      "Exploded view",
+      "Monograph",
+      "The jewel"
+    ]
+  },
+  "visual": {
+    "shots": [
+      "boards/shots/directions-1400.png",
+      "boards/shots/foundation-1280.png",
+      "boards/shots/landing-1280-fold.png",
+      "boards/shots/landing-1280-travel-stage-01.png",
+      "boards/shots/landing-1280-travel-stage-04.png",
+      "boards/shots/landing-390-fold.png",
+      "boards/shots/landing-1280-squint.png",
+      "qa/shots/index-1280-greek.png",
+      "qa/shots/index-390-fold.png"
+    ]
+  },
+  "floor": {
+    "target_min": 44,
+    "small_targets": [],
+    "unreadable": [
+      {
+        "element": "b \"X\" in wordmark, 4.0:1 at 390 (17px #E5364F on #1D1C1A)",
+        "resolution": "Kept: part of the logotype (WCAG 1.4.3 exempts logotypes); the wordmark is also readable from the rest of the letters"
+      }
+    ],
+    "review": {
+      "independent": true,
+      "rounds": 3,
+      "clean": false,
+      "findings": [
+        {
+          "finding": "Selected work too thin and anonymous to convince a sceptical CTO",
+          "severity": "blocking",
+          "status": "fixed",
+          "resolution": "Owner confirmed no clients: section rebuilt as 'Shipped, and on the bench' with Skulyma in production (linked) and lab products labelled as such; engineer named in hero and process with GitHub link"
+        },
+        {
+          "finding": "Desktop hero at rest: only layer 01 visible, empty right column",
+          "severity": "should",
+          "status": "fixed",
+          "resolution": "Start state is now the closed stack: app layer on top with the 01-03 edges and all four leads visible"
+        },
+        {
+          "finding": "~900 px blank band (pinned stage) in static/reduced-motion renders",
+          "severity": "should",
+          "status": "fixed",
+          "resolution": "Stage is tall and pinned only when JS runs at >=761 px without reduced motion; otherwise it renders at natural height"
+        },
+        {
+          "finding": "'Review 2 fields' looked like a button that does nothing",
+          "severity": "should",
+          "status": "fixed",
+          "resolution": "Replaced by status text '35 fields checked / 2 fields waiting for a person'"
+        },
+        {
+          "finding": "Layer bars on work entries illegible, legend after the cards",
+          "severity": "should",
+          "status": "fixed",
+          "resolution": "Boxes 28x8 outlined vs filled, legend above the entries in text-muted with a worked example"
+        },
+        {
+          "finding": "Faint small text (stack lines, eyebrows, caption, footer)",
+          "severity": "should",
+          "status": "fixed",
+          "resolution": "Raised to 14-16 px text-muted (>=7:1)"
+        },
+        {
+          "finding": "CTA does not say it opens email",
+          "severity": "should",
+          "status": "fixed",
+          "resolution": "'Opens your email app.' under the button, address + Copy on the next line"
+        },
+        {
+          "finding": "Since 2013 not in the hero",
+          "severity": "should",
+          "status": "fixed",
+          "resolution": "Lede: 'an independent studio, building software since 2013'"
+        },
+        {
+          "finding": "Hero example reads as a client case",
+          "severity": "should",
+          "status": "fixed",
+          "resolution": "Caption above the stack: 'From the lab: one import declaration...'"
+        },
+        {
+          "finding": "The only shipped product shows no AI layer; AI proof is lab work",
+          "severity": "should",
+          "status": "kept",
+          "resolution": "True to the facts (owner: no clients, Skulyma is the only public product). Inventing AI proof is not an option; the AI section states method instead. The owner can add a shipped AI case when one exists"
+        },
+        {
+          "finding": "No price or engagement-size cue for founders",
+          "severity": "should",
+          "status": "kept",
+          "resolution": "Pricing is the owner's decision and unknown; the process promises a fixed price for the first slice. Open item for the owner"
+        },
+        {
+          "finding": "Phone nav chips looked like filters",
+          "severity": "minor",
+          "status": "fixed",
+          "resolution": "Plain underlined text links after 'On this page:', Contact added"
+        },
+        {
+          "finding": "Header label differed by width (Contact vs Describe your problem)",
+          "severity": "minor",
+          "status": "fixed",
+          "resolution": "One name at every width"
+        },
+        {
+          "finding": "Lab figures in the hero stack look like production results",
+          "severity": "should",
+          "status": "fixed",
+          "resolution": "Caption: 'A lab example, not a client project'"
+        },
+        {
+          "finding": "Response time only at the bottom",
+          "severity": "should",
+          "status": "fixed",
+          "resolution": "'We answer within two working days' under the hero button"
+        },
+        {
+          "finding": "Layer key: an empty box reads as unfinished",
+          "severity": "should",
+          "status": "fixed",
+          "resolution": "Legend: 'Each product uses only the layers it needs'"
+        },
+        {
+          "finding": "Desktop first screen: stack closed and slanted, lower layers show only names",
+          "severity": "should",
+          "status": "kept",
+          "resolution": "This is the start of the performance (foundation §3 Behaviour): the closed stack is what scrolling opens; all four names and leads are visible at rest, and phone/reduced motion show it fully open"
+        },
+        {
+          "finding": "No face or LinkedIn behind Mariano Cornejo",
+          "severity": "should",
+          "status": "kept",
+          "resolution": "A portrait and LinkedIn are the owner's to supply; GitHub link added. Open item for the owner"
+        },
+        {
+          "finding": "'Skip to services' visible link looks like debug UI",
+          "severity": "minor",
+          "status": "kept",
+          "resolution": "Accessibility floor for a pinned stage: a visible way past it"
+        }
+      ]
+    },
+    "primary_task": {
+      "task": "Contact the studio from a forwarded link on a phone",
+      "design": "1 tap from the first screenful (header or hero button); address and Copy visible in the first screenful",
+      "baseline": "Conventional studio site: header Contact link -> contact page or form, 2 taps; previous site: 9 screenfuls of scroll + 4 fields + broken mailto",
+      "verdict": "faster"
+    },
+    "required_content": [
+      {
+        "item": "What they build: data, models, services, apps",
+        "where": "qa/shots/index-1280-fold.png lede + stack; services rows 01-04"
+      },
+      {
+        "item": "AI emphasis",
+        "where": "lede, stack layer 02 with jewel, services row 02 tinted, 'AI where it earns its place' section"
+      },
+      {
+        "item": "Work / proof",
+        "where": "'Shipped, and on the bench': Skulyma (link) + four lab products"
+      },
+      {
+        "item": "Process",
+        "where": "'How we work', four steps, names Mariano Cornejo + GitHub"
+      },
+      {
+        "item": "Since 2013",
+        "where": "hero lede and 'Building since 2013.'"
+      },
+      {
+        "item": "Contact",
+        "where": "header button at every scroll position, hero, closing section, footer"
+      }
+    ]
+  },
+  "flow": {
+    "skipped": "Single-page site; the job ends in the visitor's own mail app. Path counted in the spec instead (1 tap)."
+  },
+  "blind_read": {
+    "wordless": {
+      "independent": true,
+      "shot": "qa/shots/index-1280-greek.png",
+      "adjectives": [
+        "calm",
+        "editorial",
+        "precise"
+      ],
+      "could_also_be": [
+        "specialty coffee roaster",
+        "boutique architecture studio",
+        "invoicing fintech"
+      ],
+      "verdict": "in_register",
+      "resolution": "Round 3 reader: 'software company for operations' / 'one-person consultancy'. Rounds 1-2 read 'legal/document processing' because of the receiving stamp and hand-inked total; both cut and the start state changed to the closed stack (app on top)."
+    },
+    "independent": true,
+    "product_guess": "A small senior software studio that builds AI systems, the backends that run them and apps, for businesses with messy operational data",
+    "findings": [
+      {
+        "finding": "Remembered tomorrow: the stack turning a declaration into model, API and app; the layer bars with the model in red",
+        "resolution": "Signature works; kept"
+      },
+      {
+        "finding": "Template signals: cream buttons on dark, numbered rows, four-column steps, 2x2 cards, giant '2013', red dot bullet",
+        "resolution": "Giant 2013 cut (vanity number). Rows, steps and the 2x2 follow the content's shape (a set of layers, a sequence, four peer products) and are kept; the dot is the AI signature, never a bullet elsewhere"
+      },
+      {
+        "finding": "Resembles Linear/Vercel-style agency sites",
+        "resolution": "Kept with reason: the category's code (dark, precise, typographic) is the floor; the warm graphite, paper layers, ruby jewel and the exploded stack are what differ"
+      },
+      {
+        "finding": "Mobile nav chips looked like filters; 'AI' nav label unclear next to Services",
+        "resolution": "Text links; nav label 'AI approach'"
+      },
+      {
+        "finding": "Skewed card text a bit hard to read",
+        "resolution": "Skew reduced 8 -> 5 degrees; phone shows the layers unskewed"
+      },
+      {
+        "finding": "Q7 belief: 'they build the whole AI pipeline, from scanned paperwork to the app, and tell you when a rule beats AI'",
+        "resolution": "Matches the Statement"
+      }
+    ]
+  },
+  "frameworks": {
+    "squint": {
+      "finding": "On landing-1280-squint the headline block and the paper CTA hold the left; the stack is the one mass on the right. One focal pair, no competing accent"
+    },
+    "one_thing": {
+      "finding": "Describe your problem: the only primary-styled action, in header, hero and contact"
+    },
+    "why_audit": {
+      "finding": "Every token traced to the reference world or a constraint in foundation §4; the giant year was the one element without a job and was cut"
+    },
+    "any_other_product": {
+      "finding": "Logo-off: the exploded four-layer stack and the red AI jewel are not used by other studios read; a competitor's name breaks the thesis because it rests on one person building all four layers"
+    },
+    "real_content": {
+      "finding": "Real copy throughout; worst cases checked: long email wraps at 390, 'In the lab: neighbourhood shops' wraps beside the boxes without overlap"
+    },
+    "heuristics": {
+      "finding": "Visibility: copy feedback in a live region; error prevention: the address stays visible when mailto fails; consistency: one action name"
+    },
+    "accessibility": {
+      "finding": "All text >=4.5:1 measured except the logotype X; targets >=44 px measured; focus ring 5.6:1; reduced motion = resting state; no JS = full content"
+    },
+    "convention": {
+      "finding": "Logo top-left, <=6 nav items, contact in header, email as text kept. Broken on purpose: services as layers instead of cards, hero as a drawn system"
+    }
+  },
+  "decisions": [
+    {
+      "decision": "Warm graphite page #1D1C1A, dark default",
+      "tokens": [
+        "canvas",
+        "surface",
+        "raised",
+        "line",
+        "line-strong"
+      ],
+      "scope": [
+        "home"
+      ],
+      "covers": [
+        "home"
+      ],
+      "why": "The register is a closed watch case / tool body; the owner chose a dark site deliberately (commit 64b203e, 'abstraction-inspired color scheme')",
+      "source": "git commit 64b203e in the repo",
+      "source_type": "user",
+      "matches_default": true
+    },
+    {
+      "decision": "Text ramp ECE8E1 / B4AFA6 / 9C978D",
+      "tokens": [
+        "text",
+        "text-muted",
+        "text-faint"
+      ],
+      "scope": [
+        "home"
+      ],
+      "covers": [
+        "home"
+      ],
+      "why": "Warm neutrals tinted to the graphite; each pair computed >=5.3:1 so muted text survives the dark page",
+      "source": "computed contrast, foundation §4",
+      "source_type": "evidence"
+    },
+    {
+      "decision": "Paper #ECE6D8 for the input and app layers and the primary button",
+      "tokens": [
+        "paper",
+        "paper-ink",
+        "paper-muted"
+      ],
+      "scope": [
+        "home"
+      ],
+      "covers": [
+        "home"
+      ],
+      "why": "The only light material: the document that comes in and the screen that goes out; the primary action shares the app layer's material",
+      "source": "reference world: scanned declaration, phone in hand",
+      "source_type": "evidence"
+    },
+    {
+      "decision": "Ruby jewel #E5364F means AI only",
+      "tokens": [
+        "jewel",
+        "jewel-text",
+        "stamp"
+      ],
+      "scope": [
+        "home"
+      ],
+      "covers": [
+        "home"
+      ],
+      "why": "The owner's own brand X is red (unused asset new-hero-image-abstrax.png); a watch's ruby bearing sits at the pivot, as AI does in the studio's work",
+      "source": "repo asset new-hero-image-abstrax.png",
+      "source_type": "user"
+    },
+    {
+      "decision": "Semantic success/error tones",
+      "tokens": [
+        "success",
+        "error"
+      ],
+      "scope": [
+        "home"
+      ],
+      "covers": [
+        "home"
+      ],
+      "why": "Only the copy action can fail; one muted error tone distinct from the jewel",
+      "source": "spec §7",
+      "source_type": "constraint"
+    },
+    {
+      "decision": "Mona Sans, engraved width for display and labels, text width for body",
+      "tokens": [
+        "font"
+      ],
+      "scope": [
+        "home"
+      ],
+      "covers": [
+        "home"
+      ],
+      "why": "Wide grotesk lettering of caliper scales and casebacks, and a reading width, from one variable file",
+      "source": "reference world 2; Google Fonts, SIL OFL, loaded in every board",
+      "source_type": "evidence"
+    },
+    {
+      "decision": "Monospace only inside the service layer's code",
+      "tokens": [
+        "mono"
+      ],
+      "scope": [
+        "home"
+      ],
+      "covers": [
+        "home"
+      ],
+      "why": "It is literal code there; elsewhere monospace is the dark-technical cliché",
+      "source": "foundation §8",
+      "source_type": "constraint"
+    },
+    {
+      "decision": "8 px spacing scale, spacious between sections, tight inside",
+      "tokens": [
+        "space-1",
+        "space-2",
+        "space-3",
+        "space-4",
+        "space-5",
+        "space-6",
+        "space-7",
+        "space-8",
+        "space-9",
+        "space-10",
+        "pad"
+      ],
+      "scope": [
+        "home"
+      ],
+      "covers": [
+        "home"
+      ],
+      "why": "One evaluative visit by a sceptical buyer: each block dense with specifics, separated clearly",
+      "source": "kb/design/industries/consumer-physical.md portfolio density",
+      "source_type": "kb"
+    },
+    {
+      "decision": "Radius 3 px",
+      "tokens": [
+        "radius-sm"
+      ],
+      "scope": [
+        "home"
+      ],
+      "covers": [
+        "home"
+      ],
+      "why": "A machined chamfer, not a soft card",
+      "source": "reference world: machined tool bodies",
+      "source_type": "hypothesis",
+      "test": "Cold reader of a 0 px vs 3 px vs 12 px version names the 3 px one 'engineered'"
+    },
+    {
+      "decision": "Mechanical easing, 120 ms colour transitions, stack driven by scroll position",
+      "tokens": [
+        "ease-mech"
+      ],
+      "scope": [
+        "home"
+      ],
+      "covers": [
+        "home"
+      ],
+      "why": "The stack is the one moving thing; nothing else animates so the motion stays meaningful",
+      "source": "foundation §3 Behaviour",
+      "source_type": "evidence"
+    },
+    {
+      "decision": "Behaviour demonstrates: the stack opens on scroll",
+      "scope": [
+        "home"
+      ],
+      "covers": [
+        "home"
+      ],
+      "why": "The statement is 'one person builds all four layers'; seeing the layers come apart shows it, deleting the motion leaves only a headline",
+      "source_type": "hypothesis",
+      "test": "Five visitors scroll the hero and are asked what the studio builds; at least four name more than one layer"
+    }
+  ],
+  "inputs": {
+    "foundation.md": "524c9f267220808c",
+    "specs/landing.md": "54ec9bc1419dce1b"
+  }
+}

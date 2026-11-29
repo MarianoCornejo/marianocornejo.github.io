@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AbstraX Lab — directions</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Mona+Sans:wdth,wght@75..125,300..900&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=Public+Sans:wght@400;600&family=Big+Shoulders+Display:wght@700;900&family=Zilla+Slab:wght@400;600&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0}
+body{background:#888;font-family:system-ui;padding:24px;display:grid;gap:40px}
+.note{font:600 14px/1.4 system-ui;color:#111;background:#fff;padding:10px 14px;max-width:1280px}
+.frag{width:100%;max-width:1280px;min-height:640px;position:relative;overflow:hidden}
+a.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;text-decoration:none}
+
+/* A — Exploded view */
+[data-direction=a]{background:#1D1C1A;color:#ECE8E1;font-family:"Mona Sans",system-ui;padding:40px 56px;display:grid;grid-template-columns:5fr 7fr;gap:40px}
+[data-direction=a] .wm{font-stretch:125%;font-weight:700;letter-spacing:.02em;font-size:18px}
+[data-direction=a] .wm b{color:#E5364F}
+[data-direction=a] h1{font-stretch:118%;font-weight:640;font-size:58px;line-height:1.02;margin:64px 0 20px;letter-spacing:-.01em}
+[data-direction=a] p{color:#B4AFA6;font-size:18px;line-height:1.55;max-width:34ch}
+[data-direction=a] .btn{background:#E5364F;color:#fff;font-weight:600;border-radius:3px;margin-top:28px}
+[data-direction=a] .stack{position:relative;height:560px}
+.layer{position:absolute;left:50%;width:330px;transform:translateX(-50%) skewY(-8deg) rotate(0);border:1px solid #4A4741;background:#26241F;padding:14px 16px;font-size:13px;color:#CFC9BF;border-radius:4px}
+.layer .k{font-stretch:125%;font-size:11px;font-weight:600;color:#8E897F;display:block;margin-bottom:6px;letter-spacing:.04em}
+.l0{top:6px;background:#E9E3D6;color:#3a3630;border-color:#E9E3D6}
+.l0 .stamp{display:inline-block;border:2px solid #b23;color:#b23;padding:0 6px;transform:rotate(-6deg);font-weight:700;margin-left:8px}
+.l1{top:150px}.l1 .jewel{width:10px;height:10px;border-radius:50%;background:#E5364F;display:inline-block;margin-right:6px;box-shadow:0 0 0 3px #3a1d22}
+.l2{top:290px;font-family:ui-monospace,Menlo,monospace}
+.l3{top:420px;width:200px;background:#F4F1EB;color:#1D1C1A}
+.lead{position:absolute;right:40px;font-stretch:125%;font-size:12px;color:#8E897F}
+.lead i{font-style:normal;color:#ECE8E1;font-weight:700;margin-right:8px}
+
+/* B — Monograph */
+[data-direction=b]{background:#E6E6E1;color:#17181A;font-family:"Public Sans",system-ui;padding:40px 56px}
+[data-direction=b] .wm{font-family:"Public Sans";font-weight:600;font-size:18px}
+[data-direction=b] h1{font-family:"Source Serif 4";font-weight:600;font-size:64px;line-height:1.05;max-width:16ch;margin:56px 0 20px}
+[data-direction=b] p{font-family:"Source Serif 4";font-size:20px;line-height:1.5;max-width:38ch;color:#33353a}
+[data-direction=b] .btn{background:#17181A;color:#fff;margin-top:24px}
+[data-direction=b] .plates{position:absolute;right:56px;top:110px;display:grid;grid-template-columns:1fr 1fr;gap:16px;width:470px}
+.plate{background:#fff;height:200px;padding:12px;font-size:12px;display:flex;flex-direction:column;justify-content:flex-end;border:1px solid #cfcfc8}
+.plate .scr{flex:1;background:#f0efe9;margin-bottom:8px;border-radius:2px;display:grid;place-items:center;color:#777;font-size:12px}
+.plate b{font-weight:600}
+
+/* C — The jewel */
+[data-direction=c]{background:#5B1220;color:#F2E7D7;font-family:"Zilla Slab",serif;padding:40px 56px}
+[data-direction=c] .wm{font-family:"Big Shoulders Display";font-weight:900;font-size:22px;letter-spacing:.04em}
+[data-direction=c] h1{font-family:"Big Shoulders Display";font-weight:900;font-size:150px;line-height:.86;text-transform:uppercase;margin:36px 0 18px}
+[data-direction=c] p{font-size:21px;line-height:1.45;max-width:44ch}
+[data-direction=c] .btn{background:#F2E7D7;color:#5B1220;font-weight:600;margin-top:22px}
+[data-direction=c] .log{position:absolute;right:56px;top:60px;width:300px;font-size:15px;line-height:1.5}
+.log div{border-top:1px solid #8a3a47;padding:8px 0}
+.log span{font-family:"Big Shoulders Display";font-weight:700;font-size:20px;margin-right:10px}
+</style></head><body>
+
+<div class="note">A · Exploded view — "AbstraX Lab is a watch movement seen through the caseback: your messy problem taken apart into the layers we build, AI as the jewel at the pivot." Behaviour: demonstrates (scroll takes the stack apart).</div>
+<section class="frag" data-direction="a">
+ <div>
+  <div class="wm">Abstra<b>X</b> Lab</div>
+  <h1>We take the messy part apart.</h1>
+  <p>A small senior studio that builds AI systems, apps and the infrastructure under them. The engineers you brief are the ones who ship it.</p>
+  <a class="btn" href="#">Describe your problem</a>
+ </div>
+ <div class="stack">
+  <div class="layer l0"><span class="k">01 · INPUT</span>Import declaration, scanned — 4 pages <span class="stamp">RECIBIDO</span><br>Consignee: Andes Imports SAC · CIF USD 18,420.00</div>
+  <div class="layer l1"><span class="k"><span class="jewel"></span>02 · MODEL</span>HS code 8471.30.00 — 0.94<br>Consignee — 0.98 · 37 fields read</div>
+  <div class="layer l2"><span class="k">03 · SERVICE</span>POST /declarations → 201<br>queued · audited · 212 ms</div>
+  <div class="layer l3"><span class="k">04 · APP</span><b>Ready to file</b><br>Declaration 118-2026-004512</div>
+  <div class="lead" style="top:40px"><i>01</i>What you have</div>
+  <div class="lead" style="top:180px"><i>02</i>What the model reads</div>
+  <div class="lead" style="top:320px"><i>03</i>What runs it</div>
+  <div class="lead" style="top:450px"><i>04</i>What your team touches</div>
+ </div>
+</section>
+
+<div class="note">B · Monograph — "AbstraX Lab is a studio monograph: each system shown as a plate with its caption, light aluminium paper, the work does the talking." Behaviour: still.</div>
+<section class="frag" data-direction="b">
+ <div class="wm">AbstraX Lab</div>
+ <h1>Software for the problems with no template.</h1>
+ <p>A small senior studio. AI systems, apps and the infrastructure under them, designed and built by the same hands.</p>
+ <a class="btn" href="#">Describe your problem</a>
+ <div class="plates">
+  <div class="plate"><div class="scr">customs screen</div><b>Pl. 1</b> Reading import declarations with a model</div>
+  <div class="plate"><div class="scr">clinic app</div><b>Pl. 2</b> Multi-clinic veterinary platform</div>
+  <div class="plate"><div class="scr">POS till</div><b>Pl. 3</b> A till for corner shops</div>
+  <div class="plate"><div class="scr">valuation</div><b>Pl. 4</b> Company valuation tool</div>
+ </div>
+</section>
+
+<div class="note">C · The jewel — "AbstraX Lab is the red jewel of the X: loud, rare, thirteen years of builds logged like a workshop's book." Behaviour: narrates (scroll the log year by year).</div>
+<section class="frag" data-direction="c">
+ <div class="wm">ABSTRAX LAB</div>
+ <h1>Hard<br>problems,<br>shipped.</h1>
+ <p>A small senior studio for AI systems, apps and the infrastructure under them.</p>
+ <a class="btn" href="#">Describe your problem</a>
+ <div class="log">
+  <div><span>2026</span>A model that reads customs declarations</div>
+  <div><span>2025</span>A till for corner shops</div>
+  <div><span>2024</span>Multi-clinic veterinary platform</div>
+  <div><span>2019</span>iOS apps for regulated finance</div>
+  <div><span>2013</span>First client app shipped</div>
+ </div>
+</section>
+</body></html>

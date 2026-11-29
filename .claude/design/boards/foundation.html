@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AbstraX Lab — foundation</title>
+<link href="https://fonts.googleapis.com/css2?family=Mona+Sans:wdth,wght@75..125,300..900&display=swap" rel="stylesheet">
+<style>
+:root{--canvas:#1D1C1A;--surface:#26241F;--raised:#2F2C27;--line:#3A3833;--line-strong:#4A4741;--text:#ECE8E1;--text-muted:#B4AFA6;--text-faint:#9C978D;--paper:#ECE6D8;--paper-ink:#1D1C1A;--paper-muted:#5E584E;--jewel:#E5364F;--jewel-text:#FF5A6E;--stamp:#B8233A;--success:#7FB88A;--error:#FF8A7A;--radius-sm:3px}
+*{box-sizing:border-box;margin:0}
+body{background:var(--canvas);color:var(--text);font-family:"Mona Sans",Arial,sans-serif;font-size:18px;line-height:1.55;padding:48px 56px;font-variant-numeric:tabular-nums}
+h2{font-size:13px;font-weight:600;font-stretch:125%;letter-spacing:.04em;color:var(--text-faint);margin:56px 0 16px;border-top:1px solid var(--line);padding-top:16px}
+.wm{font-weight:700;font-stretch:125%;font-size:40px}.wm b{color:var(--jewel)}
+.d{font-size:64px;line-height:1.02;font-stretch:118%;font-weight:640;letter-spacing:-.01em}
+.h2{font-size:40px;font-stretch:115%;font-weight:620;line-height:1.1}
+.h3{font-size:22px;font-stretch:110%;font-weight:600}
+.lab{font-size:13px;font-weight:600;font-stretch:125%;letter-spacing:.04em;color:var(--text-faint)}
+.m{color:var(--text-muted)}
+.sw{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:12px}
+.sw div{border:1px solid var(--line);border-radius:var(--radius-sm);overflow:hidden;font-size:14px}
+.sw span{display:block;height:64px}
+.sw p{padding:8px 10px;color:var(--text-muted)}
+.row{display:flex;flex-wrap:wrap;gap:16px;align-items:center}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:var(--radius-sm);font:600 17px/1 "Mona Sans";text-decoration:none}
+.p{background:var(--paper);color:var(--paper-ink)}.p.h{background:#fff}.p.f{outline:2px solid var(--jewel-text);outline-offset:2px}
+.q{border:1px solid var(--line-strong);color:var(--text)}
+.jewel{display:inline-block;width:10px;height:10px;border-radius:50%;background:var(--jewel);box-shadow:0 0 0 3px #3B1C22}
+.ticks{display:inline-flex;gap:6px}.ticks i{width:22px;height:4px;background:var(--line-strong)}.ticks i.on{background:var(--text-muted)}.ticks i.ai{background:var(--jewel)}
+.err{color:var(--error);font-size:15px}
+</style></head><body>
+<div class="wm">Abstra<b>X</b> Lab</div>
+<p class="m" style="margin-top:8px">A watch movement seen through the caseback: every system taken apart into its layers, AI as the jewel at the pivot.</p>
+
+<h2>Type · Mona Sans, engraved (wdth 118–125) and text (wdth 100)</h2>
+<div class="d">We take the messy part apart.</div>
+<div class="h2" style="margin-top:20px">Four layers. One team.</div>
+<div class="h3" style="margin-top:16px">Import declarations, read by a model and prepared for filing</div>
+<p class="m" style="max-width:64ch;margin-top:10px">Every model gets a test set built from your real cases. You see the score, and the cases it gets wrong, before anyone relies on it. CIF value USD 18,420.00 · 13 March 2026 · Tariff 8471.30.00</p>
+<p class="lab" style="margin-top:12px">02 Model — What the model reads</p>
+
+<h2>Colour · graphite case, paper layers, one ruby jewel (AI only)</h2>
+<div class="sw">
+<div><span style="background:#1D1C1A"></span><p>canvas #1D1C1A</p></div>
+<div><span style="background:#26241F"></span><p>surface #26241F</p></div>
+<div><span style="background:#2F2C27"></span><p>raised #2F2C27</p></div>
+<div><span style="background:#4A4741"></span><p>line-strong #4A4741</p></div>
+<div><span style="background:#ECE8E1"></span><p>text #ECE8E1 · 13.9:1</p></div>
+<div><span style="background:#B4AFA6"></span><p>text-muted · 7.8:1</p></div>
+<div><span style="background:#9C978D"></span><p>text-faint · 5.9:1</p></div>
+<div><span style="background:#ECE6D8"></span><p>paper · ink 13.7:1</p></div>
+<div><span style="background:#E5364F"></span><p>jewel #E5364F · graphic 4.0:1</p></div>
+<div><span style="background:#FF5A6E"></span><p>jewel-text · 5.6:1</p></div>
+</div>
+
+<h2>Components</h2>
+<div class="row"><a class="btn p" href="#">Describe your problem</a><a class="btn p h" href="#">Describe your problem</a><a class="btn p f" href="#">Describe your problem</a><a class="btn q" href="#">Copy</a><a class="btn q" href="#">Copied</a></div>
+<p class="err" style="margin-top:12px">Couldn't copy. Select the address and copy it.</p>
+
+<h2>Signature · the jewel and the layer index</h2>
+<div class="row"><span class="jewel"></span><span class="m">marks AI, and only AI</span>
+<span class="ticks"><i class="on"></i><i class="on ai"></i><i class="on"></i><i class="on"></i></span><span class="m">layers built: data in, models, services, apps</span></div>
+</body></html>

@@ -41,3 +41,6 @@ yarn-error.log*
 # Build outputs (if using build tools)
 /dist/
 /build/
+# Design screenshots (regenerable)
+.claude/design/boards/shots/
+.claude/design/qa/shots/

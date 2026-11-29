@@ -1,1098 +1,368 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>AbstraX Lab - Enterprise Software Solutions | iOS, Web, AI Development</title>
-  
-  <!-- SEO Meta Tags -->
-  <meta name="description" content="AbstraX Lab delivers enterprise-grade software solutions including iOS apps, web development, AI/ML integration, and backend systems. 11+ years of proven expertise serving Fortune 500 standards." />
-  <meta name="keywords" content="software development, iOS apps, web development, AI ML, backend systems, enterprise solutions, software outsourcing" />
-  <meta name="author" content="AbstraX Lab" />
-  <meta name="robots" content="index, follow" />
-  
-  <!-- Open Graph Meta Tags -->
-  <meta property="og:title" content="AbstraX Lab - Enterprise Software Solutions" />
-  <meta property="og:description" content="Transform your ideas into enterprise-grade software solutions with 11+ years of proven expertise." />
-  <meta property="og:type" content="website" />
-  <meta property="og:url" content="https://marianocornejo.github.io" />
-  <meta property="og:site_name" content="AbstraX Lab" />
-  
-  <!-- Twitter Card Meta Tags -->
-  <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="AbstraX Lab - Enterprise Software Solutions" />
-  <meta name="twitter:description" content="Transform your ideas into enterprise-grade software solutions with 11+ years of proven expertise." />
-  
-  <!-- Structured Data -->
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "Organization",
-    "name": "AbstraX Lab",
-    "description": "Enterprise software development company specializing in iOS apps, web development, AI/ML, and backend systems.",
-    "url": "https://marianocornejo.github.io",
-    "email": "mcornejo@abstraxlab.com",
-    "foundingDate": "2013",
-    "sameAs": []
-  }
-  </script>
-  
-  <!-- Preload critical resources -->
-  <link rel="preload" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" as="style" />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
-  
-  <style>
-    /* CSS Custom Properties */
-    :root {
-      --primary-bg: #0a0f1c;
-      --secondary-bg: #1a2332;
-      --accent-blue: #4a9eff;
-      --accent-purple: #8b5cf6;
-      --accent-hover: #3b82f6;
-      --text-primary: #f8fafc;
-      --text-secondary: #cbd5e1;
-      --text-muted: #94a3b8;
-      --border-color: rgba(255, 255, 255, 0.1);
-      --shadow-soft: 0 4px 20px rgba(0, 0, 0, 0.3);
-      --shadow-sharp: 0 8px 32px rgba(0, 0, 0, 0.4);
-      --gradient-primary: linear-gradient(135deg, #0a0f1c 0%, #1a2332 100%);
-      --gradient-abstract: linear-gradient(135deg, #4a9eff 0%, #8b5cf6 50%, #06b6d4 100%);
-      --gradient-accent: linear-gradient(135deg, #4a9eff 0%, #8b5cf6 100%);
-      --transition-fast: 0.2s ease;
-      --transition-medium: 0.4s ease;
-      --transition-slow: 0.6s ease;
-      --border-radius: 12px;
-      --container-max: 1200px;
-      --section-padding: clamp(60px, 10vw, 120px);
-      --header-height: 80px;
-    }
-
-    /* Modern Reset */
-    *, *::before, *::after {
-      margin: 0;
-      padding: 0;
-      box-sizing: border-box;
-    }
-
-    html {
-      scroll-behavior: smooth;
-      font-size: 16px;
-      scroll-padding-top: var(--header-height);
-    }
-
-    body {
-      background-color: var(--primary-bg);
-      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
-      color: var(--text-primary);
-      line-height: 1.6;
-      overflow-x: hidden;
-      -webkit-font-smoothing: antialiased;
-      -moz-osx-font-smoothing: grayscale;
-      padding-top: var(--header-height);
-    }
-
-    /* Typography Scale */
-    .text-xs { font-size: 0.75rem; line-height: 1.4; }
-    .text-sm { font-size: 0.875rem; line-height: 1.5; }
-    .text-base { font-size: 1rem; line-height: 1.6; }
-    .text-lg { font-size: 1.125rem; line-height: 1.6; }
-    .text-xl { font-size: 1.25rem; line-height: 1.5; }
-    .text-2xl { font-size: 1.5rem; line-height: 1.4; }
-    .text-3xl { font-size: 1.875rem; line-height: 1.3; }
-    .text-4xl { font-size: 2.25rem; line-height: 1.2; }
-    .text-5xl { font-size: 3rem; line-height: 1.1; }
-    .text-6xl { font-size: 3.75rem; line-height: 1; }
-
-    /* Container */
-    .container {
-      max-width: var(--container-max);
-      margin: 0 auto;
-      padding: 0 clamp(20px, 4vw, 40px);
-    }
-
-    /* Header */
-    header {
-      position: fixed;
-      top: 0;
-      left: 0;
-      right: 0;
-      z-index: 1000;
-      background: rgba(26, 26, 26, 0.95);
-      backdrop-filter: blur(20px);
-      border-bottom: 1px solid var(--border-color);
-      transition: var(--transition-medium);
-    }
-
-    .header-content {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      padding: 1rem 0;
-    }
-
-    .logo {
-      font-size: clamp(1.5rem, 3vw, 2rem);
-      font-weight: 700;
-      letter-spacing: -0.02em;
-      transition: var(--transition-fast);
-    }
-
-    .logo:hover {
-      transform: translateY(-1px);
-    }
-
-    .logo .x {
-      color: var(--accent-blue);
-      font-style: italic;
-      transform: rotate(-8deg);
-      display: inline-block;
-      text-shadow: 0 2px 4px rgba(230, 57, 70, 0.3);
-      margin: 0 2px;
-      transition: var(--transition-fast);
-    }
-
-    .logo:hover .x {
-      transform: rotate(-8deg) scale(1.1);
-      text-shadow: 0 4px 8px rgba(230, 57, 70, 0.5);
-    }
-
-    .logo .lab {
-      font-size: 0.6em;
-      vertical-align: super;
-      opacity: 0.8;
-      font-weight: 400;
-    }
-
-    /* Navigation */
-    nav {
-      display: flex;
-      gap: 2rem;
-    }
-
-    nav a {
-      text-decoration: none;
-      color: var(--text-primary);
-      font-weight: 500;
-      position: relative;
-      transition: var(--transition-fast);
-      padding: 0.5rem 0;
-    }
-
-    nav a::after {
-      content: '';
-      position: absolute;
-      bottom: 0;
-      left: 0;
-      width: 0;
-      height: 2px;
-      background: var(--gradient-accent);
-      transition: var(--transition-fast);
-    }
-
-    nav a:hover {
-      color: var(--accent-blue);
-      transform: translateY(-1px);
-    }
-
-    nav a:hover::after {
-      width: 100%;
-    }
-
-    /* Progress Indicator */
-    .progress-bar {
-      position: fixed;
-      top: 0;
-      left: 0;
-      height: 3px;
-      background: var(--gradient-accent);
-      transform-origin: left;
-      transform: scaleX(0);
-      transition: transform 0.1s ease;
-      z-index: 1001;
-    }
-
-    /* Hero Section */
-    .hero {
-      min-height: calc(100vh - var(--header-height));
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      text-align: center;
-      position: relative;
-      background: var(--gradient-primary);
-      overflow: hidden;
-      padding-top: calc(var(--header-height) * -0.5);
-    }
-
-    .hero::before {
-      content: '';
-      position: absolute;
-      top: 0;
-      left: 0;
-      right: 0;
-      bottom: 0;
-      background: 
-        radial-gradient(circle at 20% 80%, rgba(74, 158, 255, 0.1) 0%, transparent 50%),
-        radial-gradient(circle at 80% 20%, rgba(139, 92, 246, 0.05) 0%, transparent 50%),
-        radial-gradient(circle at 50% 50%, rgba(6, 182, 212, 0.03) 0%, transparent 70%);
-      pointer-events: none;
-    }
-
-    .hero-content {
-      position: relative;
-      z-index: 2;
-      animation: fadeInUp 1s ease;
-    }
-
-    .hero h1 {
-      font-size: clamp(2.2rem, 6vw, 4.5rem);
-      font-weight: 700;
-      margin-bottom: 1.5rem;
-      letter-spacing: -0.02em;
-      background: var(--gradient-abstract);
-      -webkit-background-clip: text;
-      -webkit-text-fill-color: transparent;
-      background-clip: text;
-      line-height: 1.1;
-    }
-
-    .hero .subtitle {
-      font-size: clamp(1.1rem, 2.5vw, 1.4rem);
-      color: var(--text-secondary);
-      max-width: 700px;
-      margin: 0 auto 3rem;
-      font-weight: 400;
-    }
-
-    /* CTA Buttons */
-    .cta-group {
-      display: flex;
-      gap: 1rem;
-      justify-content: center;
-      flex-wrap: wrap;
-    }
-
-    .btn {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.5rem;
-      padding: 1rem 2rem;
-      text-decoration: none;
-      border-radius: var(--border-radius);
-      font-weight: 600;
-      font-size: 1rem;
-      transition: var(--transition-fast);
-      cursor: pointer;
-      border: none;
-      white-space: nowrap;
-    }
-
-    .btn-primary {
-      background: var(--gradient-accent);
-      color: white;
-      box-shadow: var(--shadow-soft);
-    }
-
-    .btn-primary:hover {
-      transform: translateY(-2px);
-      box-shadow: var(--shadow-sharp);
-    }
-
-    .btn-secondary {
-      background: transparent;
-      color: var(--text-primary);
-      border: 2px solid var(--border-color);
-    }
-
-    .btn-secondary:hover {
-      border-color: var(--accent-blue);
-      color: var(--accent-blue);
-      transform: translateY(-2px);
-    }
-
-    /* Sections */
-    .section {
-      padding: var(--section-padding) 0;
-      position: relative;
-    }
-
-    .section-header {
-      text-align: center;
-      margin-bottom: 4rem;
-    }
-
-    .section-title {
-      font-size: clamp(2rem, 4vw, 3rem);
-      font-weight: 700;
-      margin-bottom: 1rem;
-      letter-spacing: -0.02em;
-    }
-
-    .section-subtitle {
-      font-size: clamp(1rem, 2vw, 1.2rem);
-      color: var(--text-secondary);
-      max-width: 600px;
-      margin: 0 auto;
-    }
-
-    /* Service Cards */
-    .services-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-      gap: 2rem;
-      margin-top: 3rem;
-    }
-
-    .service-card {
-      background: var(--secondary-bg);
-      border-radius: var(--border-radius);
-      padding: 2rem;
-      border: 1px solid var(--border-color);
-      transition: var(--transition-medium);
-      position: relative;
-      overflow: hidden;
-    }
-
-    .service-card::before {
-      content: '';
-      position: absolute;
-      top: 0;
-      left: 0;
-      right: 0;
-      height: 3px;
-      background: var(--gradient-accent);
-      transform: scaleX(0);
-      transition: var(--transition-medium);
-    }
-
-    .service-card:hover {
-      transform: translateY(-4px);
-      box-shadow: var(--shadow-sharp);
-      border-color: var(--accent-blue);
-    }
-
-    .service-card:hover::before {
-      transform: scaleX(1);
-    }
-
-    .service-icon {
-      width: 60px;
-      height: 60px;
-      background: var(--gradient-accent);
-      border-radius: 12px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      margin-bottom: 1.5rem;
-      font-size: 1.5rem;
-    }
-
-    .service-title {
-      font-size: 1.25rem;
-      font-weight: 600;
-      margin-bottom: 1rem;
-      color: var(--text-primary);
-    }
-
-    .service-description {
-      color: var(--text-secondary);
-      margin-bottom: 1.5rem;
-      line-height: 1.6;
-    }
-
-    .tech-stack {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 0.5rem;
-    }
-
-    .tech-tag {
-      background: rgba(230, 57, 70, 0.1);
-      color: var(--accent-blue);
-      padding: 0.25rem 0.75rem;
-      border-radius: 20px;
-      font-size: 0.875rem;
-      font-family: 'JetBrains Mono', monospace;
-      border: 1px solid rgba(230, 57, 70, 0.2);
-    }
-
-    /* Technology Showcase */
-    .tech-showcase {
-      background: var(--secondary-bg);
-      border-radius: var(--border-radius);
-      padding: 3rem 2rem;
-      text-align: center;
-      margin: 3rem 0;
-    }
-
-    .tech-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
-      gap: 2rem;
-      margin-top: 2rem;
-    }
-
-    .tech-item {
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      gap: 0.5rem;
-      transition: var(--transition-fast);
-    }
-
-    .tech-item:hover {
-      transform: translateY(-2px);
-    }
-
-    .tech-logo {
-      width: 48px;
-      height: 48px;
-      background: var(--gradient-accent);
-      border-radius: 8px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-weight: bold;
-      color: white;
-    }
-
-    .tech-name {
-      font-size: 0.875rem;
-      color: var(--text-secondary);
-      font-family: 'JetBrains Mono', monospace;
-    }
-
-    /* About Section */
-    .about-content {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 4rem;
-      align-items: center;
-      margin-top: 3rem;
-    }
-
-    .about-text {
-      font-size: 1.125rem;
-      line-height: 1.7;
-      color: var(--text-secondary);
-    }
-
-    .stats-grid {
-      display: grid;
-      grid-template-columns: repeat(2, 1fr);
-      gap: 2rem;
-    }
-
-    .stat-item {
-      text-align: center;
-      padding: 1.5rem;
-      background: var(--secondary-bg);
-      border-radius: var(--border-radius);
-      border: 1px solid var(--border-color);
-    }
-
-    .stat-number {
-      font-size: 2.5rem;
-      font-weight: 700;
-      color: var(--accent-blue);
-      display: block;
-    }
-
-    .stat-label {
-      font-size: 0.875rem;
-      color: var(--text-secondary);
-      text-transform: uppercase;
-      letter-spacing: 0.05em;
-    }
-
-    /* Contact Section */
-    .contact-content {
-      max-width: 600px;
-      margin: 0 auto;
-      text-align: center;
-    }
-
-    .contact-form {
-      display: grid;
-      gap: 1.5rem;
-      margin-top: 2rem;
-    }
-
-    .form-group {
-      display: flex;
-      flex-direction: column;
-      gap: 0.5rem;
-    }
-
-    .form-label {
-      font-weight: 500;
-      color: var(--text-primary);
-    }
-
-    .form-input, .form-textarea {
-      padding: 1rem;
-      background: var(--secondary-bg);
-      border: 1px solid var(--border-color);
-      border-radius: var(--border-radius);
-      color: var(--text-primary);
-      font-family: inherit;
-      transition: var(--transition-fast);
-    }
-
-    .form-input:focus, .form-textarea:focus {
-      outline: none;
-      border-color: var(--accent-blue);
-      box-shadow: 0 0 0 3px rgba(230, 57, 70, 0.1);
-    }
-
-    .form-textarea {
-      resize: vertical;
-      min-height: 120px;
-    }
-
-    /* Footer */
-    footer {
-      background: var(--secondary-bg);
-      border-top: 1px solid var(--border-color);
-      padding: 3rem 0 2rem;
-      text-align: center;
-    }
-
-    .footer-content {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-      gap: 2rem;
-      margin-bottom: 2rem;
-    }
-
-    .footer-section h3 {
-      font-size: 1.125rem;
-      font-weight: 600;
-      margin-bottom: 1rem;
-      color: var(--text-primary);
-    }
-
-    .footer-section p, .footer-section a {
-      color: var(--text-secondary);
-      text-decoration: none;
-      transition: var(--transition-fast);
-    }
-
-    .footer-section a:hover {
-      color: var(--accent-blue);
-    }
-
-    .footer-bottom {
-      padding-top: 2rem;
-      border-top: 1px solid var(--border-color);
-      color: var(--text-muted);
-    }
-
-    /* Animations */
-    @keyframes fadeInUp {
-      from {
-        opacity: 0;
-        transform: translateY(30px);
-      }
-      to {
-        opacity: 1;
-        transform: translateY(0);
-      }
-    }
-
-    .fade-in-up {
-      animation: fadeInUp 0.6s ease forwards;
-    }
-
-    /* Responsive Design */
-    @media (max-width: 768px) {
-      nav {
-        gap: 1rem;
-      }
-
-      .hero {
-        padding-top: 10px; /* Minimal mobile spacing */
-        padding-bottom: 40px;
-      }
-
-      .hero-content {
-        padding: 0 1rem;
-      }
-
-      .cta-group {
-        flex-direction: column;
-        align-items: center;
-      }
-
-      .btn {
-        min-width: 200px;
-        justify-content: center;
-      }
-
-      .about-content {
-        grid-template-columns: 1fr;
-        gap: 2rem;
-      }
-
-      .stats-grid {
-        grid-template-columns: 1fr;
-      }
-
-      .services-grid {
-        grid-template-columns: 1fr;
-      }
-
-      .tech-grid {
-        grid-template-columns: repeat(3, 1fr);
-      }
-
-      .header-content {
-        flex-direction: column;
-        gap: 1rem;
-        padding: 1rem 0;
-      }
-
-      nav {
-        flex-wrap: wrap;
-        justify-content: center;
-      }
-    }
-
-    /* iPhone XR and similar devices */
-    @media (max-width: 414px) and (max-height: 896px) {
-      .hero {
-        padding-top: 220px; /* Specific fix for iPhone XR dimensions */
-      }
-    }
-
-    @media (max-width: 480px) {
-      .hero {
-        padding-top: 200px; /* Extra padding for smaller screens */
-      }
-
-      .hero h1 {
-        font-size: clamp(2rem, 8vw, 2.8rem); /* Smaller title on very small screens */
-        line-height: 1.2;
-        margin-bottom: 1rem;
-      }
-
-      .tech-grid {
-        grid-template-columns: repeat(2, 1fr);
-      }
-      
-      .service-card {
-        padding: 1.5rem;
-      }
-    }
-
-    /* Utility Classes */
-    .sr-only {
-      position: absolute;
-      width: 1px;
-      height: 1px;
-      padding: 0;
-      margin: -1px;
-      overflow: hidden;
-      clip: rect(0, 0, 0, 0);
-      white-space: nowrap;
-      border: 0;
-    }
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AbstraX Lab — AI systems, services and apps, built end to end</title>
+<meta name="description" content="An independent studio building AI systems, the services that run them and the apps people use, since 2013. The person you brief is the person who builds it.">
+<link rel="canonical" href="https://abstraxlab.com/">
+<meta name="theme-color" content="#1D1C1A">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='4' fill='%231D1C1A'/%3E%3Cpath d='M9 8l14 16M23 8L9 24' stroke='%23E5364F' stroke-width='4.5' stroke-linecap='square'/%3E%3C/svg%3E">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="AbstraX Lab">
+<meta property="og:url" content="https://abstraxlab.com/">
+<meta property="og:title" content="AbstraX Lab — we take the messy part apart">
+<meta property="og:description" content="An independent studio building AI systems, the services that run them and the apps people use, since 2013.">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"AbstraX Lab","url":"https://abstraxlab.com","email":"mcornejo@abstraxlab.com","foundingDate":"2013","founder":{"@type":"Person","name":"Mariano Cornejo"},"sameAs":["https://github.com/MarianoCornejo"],"description":"Independent studio building AI systems, backend services and apps."}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Mona+Sans:wdth,wght@75..125,300..900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --canvas:#1D1C1A;--surface:#26241F;--raised:#2F2C27;--line:#3A3833;--line-strong:#4A4741;
+  --text:#ECE8E1;--text-muted:#B4AFA6;--text-faint:#9C978D;
+  --paper:#ECE6D8;--paper-ink:#1D1C1A;--paper-muted:#5E584E;
+  --jewel:#E5364F;--jewel-text:#FF5A6E;--stamp:#B8233A;--success:#7FB88A;--error:#FF8A7A;
+  --radius-sm:3px;--ease-mech:cubic-bezier(.2,.7,.1,1);
+  --space-1:4px;--space-2:8px;--space-3:12px;--space-4:16px;--space-5:24px;--space-6:32px;--space-7:48px;--space-8:64px;--space-9:96px;--space-10:128px;
+  --pad:56px;--font:"Mona Sans","Helvetica Neue",Arial,sans-serif;--mono:ui-monospace,"SF Mono",Menlo,monospace;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{background:var(--canvas);color:var(--text);font-family:var(--font);font-size:18px;line-height:1.55;font-variant-numeric:tabular-nums;-webkit-font-smoothing:antialiased}
+::selection{background:var(--paper);color:var(--paper-ink)}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--jewel-text);outline-offset:2px}
+.wrap{max-width:1312px;margin:0 auto;padding:0 var(--pad)}
+.eng{font-stretch:122%}
+h1,h2,h3{font-weight:620;text-wrap:balance}
+h2{font-size:40px;line-height:1.1;font-stretch:115%;letter-spacing:-.005em}
+h3{font-size:22px;line-height:1.25;font-stretch:110%;font-weight:600}
+p{text-wrap:pretty}
+.muted{color:var(--text-muted)}
+.label{font-size:13px;font-weight:600;font-stretch:125%;letter-spacing:.04em;color:var(--text-faint)}
+.jewel{display:inline-block;width:10px;height:10px;border-radius:50%;background:var(--jewel);box-shadow:0 0 0 3px #3B1C22;vertical-align:middle}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border-radius:var(--radius-sm);font:600 17px/1 var(--font);text-decoration:none;transition:background-color 120ms var(--ease-mech),border-color 120ms var(--ease-mech)}
+.btn-primary{background:var(--paper);color:var(--paper-ink)}
+.btn-primary:hover{background:#fff}
+.btn-quiet{border:1px solid var(--line-strong);color:var(--text);background:transparent}
+.btn-quiet:hover{border-color:var(--text-faint)}
+.copy{min-height:44px;min-width:84px;padding:0 14px;font-size:15px}
+
+/* header */
+header{position:sticky;top:0;z-index:10;background:color-mix(in oklab,var(--canvas) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.hd{display:flex;align-items:center;gap:var(--space-6);height:64px}
+.wm{font-weight:700;font-stretch:125%;font-size:19px;text-decoration:none;display:inline-flex;align-items:center;min-height:44px;letter-spacing:.01em;white-space:nowrap}
+.wm b{color:var(--jewel);font-weight:800}
+nav.top{display:flex;gap:4px;margin-left:auto}
+nav.top a{text-decoration:none;color:var(--text-muted);font-size:15px;padding:0 12px;min-width:44px;justify-content:center;min-height:44px;display:inline-flex;align-items:center;border-radius:var(--radius-sm)}
+nav.top a:hover{color:var(--text)}
+.hd .btn{min-height:44px;font-size:15px;padding:0 16px}
+.hd .btn-short{display:none}
+
+/* hero + stage */
+.stage{position:relative}
+.js-stage .stage{height:220vh}
+.stage-pin{position:relative;padding-top:var(--space-9);padding-bottom:var(--space-9);display:grid;grid-template-columns:5fr 7fr;gap:var(--space-7);align-items:center}
+.hero h1{font-size:64px;line-height:1.02;font-stretch:118%;font-weight:640;letter-spacing:-.01em;margin-bottom:var(--space-5)}
+.hero .lede{color:var(--text-muted);max-width:38ch}
+.hero .actions{display:flex;flex-wrap:wrap;gap:var(--space-3);align-items:center;margin-top:var(--space-6)}
+.mail{display:flex;flex-wrap:wrap;align-items:center;gap:var(--space-2) var(--space-3);margin-top:var(--space-4);font-size:16px;color:var(--text-muted)}
+.mail a{color:var(--text);text-underline-offset:3px}
+.skip{display:inline-flex;align-items:center;min-height:44px;margin-top:var(--space-5);font-size:15px;color:var(--text-faint);text-underline-offset:3px}
+.copied-msg{font-size:15px;min-width:1ch}
+.mail .hint{flex-basis:100%;color:var(--text-muted)}
+
+.stack{--p:1;position:relative;height:640px}
+.layer{position:absolute;left:4%;width:58%;transform:skewY(-5deg);border:1px solid var(--line-strong);border-top-color:#6A665E;background:var(--surface);padding:14px 18px 16px;border-radius:var(--radius-sm);font-size:15px;line-height:1.45;color:var(--text-muted);
+  top:calc(16px + var(--i) * (44px + var(--p) * 86px));z-index:calc(1 + var(--i))}
+.layer .k{display:block;margin-bottom:6px}
+.layer{min-height:118px}
+.layer strong{color:var(--text);font-weight:600}
+.l0{background:var(--paper);color:var(--paper-muted);border-color:var(--paper);background-image:repeating-linear-gradient(0deg,transparent 0 23px,#00000010 23px 24px)}
+.l0 .k{color:var(--paper-muted)}.l0 strong{color:var(--paper-ink)}
+.l0 .hand{font-style:italic;color:#2B4A8A}
+.stamp{position:absolute;right:14px;top:12px;border:1.5px solid var(--stamp);color:var(--stamp);padding:0 6px;transform:rotate(-6deg);font-weight:700;font-size:13px;opacity:.85;font-stretch:125%;letter-spacing:.05em}
+.l1 .jewel{margin-right:6px}
+.l1 .jewel{background:color-mix(in oklab,var(--jewel) calc(var(--p) * 100%),var(--line-strong))}
+.l2{font-family:var(--mono);font-size:14px}
+.l2 .k{font-family:var(--font)}
+.l3{width:calc(58% - var(--p) * 20%);left:calc(4% + var(--p) * 10%);box-shadow:0 -1px 0 #F4F1EB;background:#F4F1EB;color:var(--paper-muted);border-color:#F4F1EB}
+.l3 .k{color:var(--paper-muted)} .l3 strong{color:var(--paper-ink);font-size:17px}
+.l3 .chk{display:block;margin-top:10px;padding-top:8px;border-top:1px solid #DCD5C6;font-size:14px;color:var(--paper-muted)}
+.lead{position:absolute;left:66%;display:flex;gap:10px;align-items:baseline;font-size:15px;color:var(--text-muted);
+  top:calc(36px + var(--i) * (44px + var(--p) * 86px))}
+.lead b{font-stretch:125%;color:var(--text);font-weight:700;font-size:14px}
+.lead::before{content:"";position:absolute;right:calc(100% + 8px);top:.7em;width:40px;height:1px;background:var(--line-strong)}
+.cap{position:absolute;left:4%;top:-36px;max-width:60ch!important;font-size:15px;color:var(--text-muted);max-width:60ch}
+
+/* sections */
+section.block{padding:var(--space-10) 0;border-top:1px solid var(--line)}
+.sec-head{display:grid;grid-template-columns:5fr 7fr;gap:var(--space-7);margin-bottom:var(--space-8)}
+.sec-head p{color:var(--text-muted);max-width:52ch}
+.rows{border-bottom:1px solid var(--line)}
+.row{display:grid;grid-template-columns:72px 4fr 7fr;gap:var(--space-5);padding:var(--space-6) 0;border-top:1px solid var(--line);align-items:baseline}
+.row .n{font-stretch:125%;font-weight:700;font-size:15px;color:var(--text-faint)}
+.row p{color:var(--text-muted)}
+.row .stackline{display:block;margin-top:var(--space-2);font-size:16px;color:var(--text-muted)}
+.row.ai{background:#29211F;box-shadow:-16px 0 0 #29211F,16px 0 0 #29211F}
+.row.ai .n,.ai-mark{color:var(--jewel-text)}
+
+.ai-grid{display:grid;grid-template-columns:5fr 7fr;gap:var(--space-7)}
+.ai-grid h2 .jewel{margin-right:14px;width:14px;height:14px;position:relative;top:-4px}
+.tenets{display:grid;gap:var(--space-6)}
+.tenets div{border-top:1px solid var(--line);padding-top:var(--space-4)}
+.tenets strong{display:block;font-size:20px;font-stretch:110%;font-weight:600;margin-bottom:var(--space-2)}
+.tenets p{color:var(--text-muted)}
+.uses{margin-top:var(--space-6);list-style:none;display:grid;gap:0}
+.uses li{padding:var(--space-3) 0;border-top:1px solid var(--line);color:var(--text)}
+.uses li:last-child{border-bottom:1px solid var(--line)}
+
+.work{display:grid;grid-template-columns:1fr 1fr;gap:0 var(--space-7)}
+.case{border-top:1px solid var(--line);padding:var(--space-6) 0 var(--space-7)}
+.case.shipped{border-top:2px solid var(--line-strong);padding-bottom:var(--space-8)}
+.case.shipped h3{font-size:30px;font-stretch:115%;max-width:24ch}
+.case.shipped p{max-width:64ch;margin-bottom:var(--space-5)}
+.case .label{font-size:14px;color:var(--text-muted)}
+.case .sector{display:flex;justify-content:space-between;align-items:center;gap:var(--space-4);margin-bottom:var(--space-3)}
+.case h3{margin-bottom:var(--space-3)}
+.case p{color:var(--text-muted)}
+.ticks{display:inline-flex;gap:6px;align-items:center}
+.ticks i{display:block;width:28px;height:8px;border:1px solid var(--text-faint);border-radius:1px}
+.ticks i.on{background:var(--text);border-color:var(--text)} .ticks i.on.ai{background:var(--jewel);border-color:var(--jewel)}
+.ticks-legend{font-size:16px;color:var(--text-muted);margin:calc(-1 * var(--space-5)) 0 var(--space-6);display:flex;gap:var(--space-3);align-items:center;flex-wrap:wrap}
+
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:var(--space-5);counter-reset:s}
+.step{border-top:2px solid var(--line-strong);padding-top:var(--space-4)}
+.step .n{font-stretch:125%;font-weight:700;color:var(--text-faint);font-size:15px;display:block;margin-bottom:var(--space-3)}
+.step h3{font-size:20px;margin-bottom:var(--space-2)}
+.step p{color:var(--text-muted);font-size:17px}
+
+.since{display:grid;grid-template-columns:5fr 7fr;gap:var(--space-7)}
+.since .big{font-size:120px;line-height:.9;font-stretch:125%;font-weight:700;color:var(--text)}
+.since p{color:var(--text-muted);max-width:56ch;margin-bottom:var(--space-4)}
+.tools{font-size:16px;color:var(--text-muted)}
+
+.contact{padding:var(--space-10) 0}
+.contact h2{font-size:56px;font-stretch:118%;line-height:1.04;max-width:14ch;margin-bottom:var(--space-5)}
+.contact .grid{display:grid;grid-template-columns:5fr 7fr;gap:var(--space-7);align-items:end}
+.contact ul{list-style:none;color:var(--text-muted)}
+.contact li{padding:var(--space-3) 0;border-top:1px solid var(--line)}
+.contact li strong{color:var(--text);font-weight:600}
+
+footer{border-top:1px solid var(--line);padding:var(--space-6) 0 var(--space-7);font-size:16px;color:var(--text-muted)}
+.ft{display:flex;flex-wrap:wrap;gap:var(--space-4) var(--space-6);align-items:center}
+.ft nav{display:flex;flex-wrap:wrap;gap:0 var(--space-2)}
+.ft nav a{color:var(--text-muted);text-decoration:none;min-height:44px;min-width:44px;justify-content:center;display:inline-flex;align-items:center;padding:0 8px}
+.ft .right{margin-left:auto;min-height:44px;display:inline-flex;align-items:center}
+
+.js-stage .stage-pin{position:sticky;top:64px;height:calc(100vh - 64px);min-height:660px;padding-top:0;padding-bottom:0}
+/* phone */
+@media (max-width:760px){
+  :root{--pad:20px}
+  body{font-size:17px}
+  .hd{height:56px;gap:var(--space-3)}
+  nav.top{display:none}
+  .hd .btn{margin-left:auto}
+  .hd .btn{font-size:15px;padding:0 12px}
+  .wm{font-size:17px}
+  html{scroll-padding-top:64px}
+  .stage,.js-stage .stage{height:auto}
+  .js-stage .stage-pin{position:static;height:auto;min-height:0;padding-top:var(--space-6);padding-bottom:0}
+  .stage-pin{position:static;height:auto;min-height:0;display:block;padding-top:var(--space-6)}
+  .hero h1{font-size:40px}
+  .hero .actions .btn{width:100%}
+  .skip{display:none}
+  .jump{display:flex!important}
+  .stack{--p:1!important;height:auto;margin-top:var(--space-8);display:grid;gap:var(--space-3);padding-bottom:var(--space-7)}
+  .layer{position:relative;top:auto!important;left:auto;width:auto;transform:none}
+  .l3{width:auto;left:auto}
+  .lead{display:none}
+  .layer .k::after{content:attr(data-lead);display:block;color:inherit;opacity:.85;font-stretch:100%;letter-spacing:0;font-weight:500;font-size:14px;margin-top:2px}
+  .cap{position:static;order:-1;margin-bottom:var(--space-1);max-width:none!important}
+  section.block{padding:var(--space-8) 0}
+  h2{font-size:30px}
+  .sec-head,.ai-grid,.since,.contact .grid{grid-template-columns:1fr;gap:var(--space-5)}
+  .sec-head{margin-bottom:var(--space-6)}
+  .row{grid-template-columns:44px 1fr;gap:var(--space-2) var(--space-3)}
+  .row p{grid-column:2}
+  .work{grid-template-columns:1fr}
+  .case.shipped h3{font-size:24px}
+  .case.shipped .btn{width:100%}
+  .steps{grid-template-columns:1fr;gap:var(--space-5)}
+  .since .big{font-size:72px}
+  .contact{padding:var(--space-8) 0}
+  .contact h2{font-size:36px}
+  .contact .btn{width:100%}
+  .ft .right{margin-left:0}
+}
+.jump{display:none;flex-wrap:wrap;gap:var(--space-2);margin-top:var(--space-5)}
+.jump{align-items:center;font-size:16px;color:var(--text-faint);gap:0 4px!important}.jump a{min-height:44px;display:inline-flex;align-items:center;padding:0 6px;color:var(--text);text-underline-offset:3px;font-size:16px}
+</style>
 </head>
 <body>
-  <!-- Progress Bar -->
-  <div class="progress-bar" id="progressBar"></div>
+<header>
+  <div class="wrap hd">
+    <a class="wm" href="#top" aria-label="AbstraX Lab, back to top">Abstra<b>X</b>&nbsp;Lab</a>
+    <nav class="top" aria-label="Sections">
+      <a href="#services">Services</a><a href="#ai">AI approach</a><a href="#work">Work</a><a href="#process">Process</a>
+    </nav>
+    <a class="btn btn-primary js-mail" href="mailto:mcornejo@abstraxlab.com?subject=Problem%20description&amp;body=What%27s%20messy%20today%3A%0D%0A%0D%0AWho%20suffers%20it%3A%0D%0A%0D%0AWhat%20done%20looks%20like%3A%0D%0A%0D%0ACompany%3A%20">Describe your problem</a>
+  </div>
+</header>
 
-  <!-- Header -->
-  <header>
-    <div class="container">
-      <div class="header-content">
-        <div class="logo">
-          Abstra<span class="x">X</span><span class="lab">Lab</span>
-        </div>
-        <nav>
-          <a href="#about">About</a>
-          <a href="#services">Services</a>
-          <a href="#technologies">Tech Stack</a>
-          <a href="#contact">Contact</a>
-        </nav>
+<main id="top">
+<div class="stage" id="stage">
+  <div class="wrap stage-pin">
+    <div class="hero">
+      <h1>We take the messy part apart.</h1>
+      <p class="lede">AbstraX Lab is an independent studio, building software since 2013. We make AI systems, the services that run them and the apps people use. You brief Mariano Cornejo, the engineer who builds it.</p>
+      <div class="actions">
+        <a class="btn btn-primary js-mail" href="mailto:mcornejo@abstraxlab.com?subject=Problem%20description&amp;body=What%27s%20messy%20today%3A%0D%0A%0D%0AWho%20suffers%20it%3A%0D%0A%0D%0AWhat%20done%20looks%20like%3A%0D%0A%0D%0ACompany%3A%20">Describe your problem</a>
       </div>
+      <div class="mail"><span class="hint">Opens your email app. We answer within two working days.</span> Or write to <a href="mailto:mcornejo@abstraxlab.com">mcornejo@abstraxlab.com</a>
+        <button class="btn btn-quiet copy js-copy" type="button">Copy</button><span class="copied-msg" role="status" aria-live="polite"></span></div>
+      <nav class="jump" aria-label="On this page"><span>On this page:</span><a href="#services">Services</a><a href="#ai">AI approach</a><a href="#work">Work</a><a href="#process">Process</a><a href="#contact">Contact</a></nav>
+      <a class="skip" href="#services">Skip to services</a>
     </div>
-  </header>
+    <figure class="stack" id="stack" aria-label="Example: one import declaration taken apart into the four layers we built for it">
+      <div class="layer l0" style="--i:0"><span class="k label" data-lead="What you have">01 Input</span>
+        <strong>Import declaration</strong>, scanned, 4 pages<br>Consignee: Andes Imports SAC<br>CIF value: USD 18,420.00</div>
+      <div class="layer l1" style="--i:1"><span class="k label" data-lead="What the model reads"><span class="jewel" aria-hidden="true"></span>02 Model</span>
+        <strong>37 fields read</strong> in 4.1 s<br>Tariff code 8471.30.00, confidence 0.94<br>2 fields sent to a person to check</div>
+      <div class="layer l2" style="--i:2"><span class="k label" data-lead="What runs it">03 Service</span>
+        <strong>POST /declarations → 201</strong><br>queued, audited, 212 ms</div>
+      <div class="layer l3" style="--i:3"><span class="k label" data-lead="What your team touches">04 App</span>
+        <strong>Ready to file</strong><br>Declaration 118-2026-004512<span class="chk">35 fields checked<br>2 fields waiting for a person</span></div>
+      <div class="lead" style="--i:0"><b>01</b>What you have</div>
+      <div class="lead" style="--i:1"><b>02</b>What the model reads</div>
+      <div class="lead" style="--i:2"><b>03</b>What runs it</div>
+      <div class="lead" style="--i:3"><b>04</b>What your team touches</div>
+      <figcaption class="cap">A lab example, not a client project: one import declaration and the four layers we build around it.</figcaption>
+    </figure>
+  </div>
+</div>
 
-  <!-- Hero Section -->
-  <section class="hero" id="home">
-    <div class="container">
-      <div class="hero-content">
-        <h1>Enterprise Software Solutions</h1>
-        <p class="subtitle">
-          We transform complex business challenges into elegant, scalable software solutions. 
-          With 11+ years of proven expertise across Fortune 500 standards, we deliver 
-          iOS applications, web platforms, AI integration, and robust backend systems.
-        </p>
-        <div class="cta-group">
-          <a href="#contact" class="btn btn-primary">Start Your Project</a>
-          <a href="#services" class="btn btn-secondary">Explore Services</a>
-        </div>
-      </div>
+<section class="block" id="services">
+  <div class="wrap">
+    <div class="sec-head"><h2>Four layers, one pair of hands.</h2>
+      <p>Most real problems cross all four. We build all four, so nothing gets lost between three vendors and a handover document.</p></div>
+    <div class="rows">
+      <div class="row"><span class="n">01</span><h3>Data in</h3><p>Documents, spreadsheets, old databases, inboxes. We get messy inputs into shape: ingestion, cleaning and pipelines you can rerun.<span class="stackline">Python, SQL, AWS</span></p></div>
+      <div class="row ai"><span class="n">02 <span class="jewel" aria-hidden="true"></span></span><h3>Models</h3><p>Agents that work your tools, document reading, search and answers over your own files, classification and forecasts. Each one measured against your real cases before it ships.<span class="stackline">OpenAI, Hugging Face, PyTorch, evaluation sets</span></p></div>
+      <div class="row"><span class="n">03</span><h3>Services</h3><p>The APIs, backends and cloud that run it safely: queues, audit logs, permissions, infrastructure written as code.<span class="stackline">Node.js, Python, PostgreSQL, AWS, Docker</span></p></div>
+      <div class="row"><span class="n">04</span><h3>Apps</h3><p>Native iOS, web and cross-platform apps that your team and your customers actually use every day.<span class="stackline">Swift, SwiftUI, React, Next.js, Flutter</span></p></div>
+      <div class="row"><span class="n">—</span><h3>Second opinions</h3><p>An architecture review, or a hard look at an AI plan before you commit the budget.</p></div>
     </div>
-  </section>
+  </div>
+</section>
 
-  <!-- About Section -->
-  <section id="about" class="section">
-    <div class="container">
-      <div class="section-header">
-        <h2 class="section-title">About AbstraX Lab</h2>
-        <p class="section-subtitle">
-          Delivering enterprise-grade software solutions with precision, innovation, and unwavering quality standards.
-        </p>
-      </div>
-      
-      <div class="about-content">
-        <div class="about-text">
-          <p>
-            With over a decade of software engineering excellence, AbstraX Lab specializes in transforming 
-            abstract concepts into robust, production-ready solutions. Our expertise spans mobile application 
-            development, web platforms, artificial intelligence integration, and scalable backend architectures.
-          </p>
-          <br>
-          <p>
-            We pride ourselves on delivering Fortune 500-quality standards while maintaining the agility 
-            and personal attention of a boutique consultancy. Every project benefits from our deep technical 
-            expertise, proven methodologies, and commitment to long-term partnership success.
-          </p>
-        </div>
-        
-        <div class="stats-grid">
-          <div class="stat-item">
-            <span class="stat-number">11+</span>
-            <span class="stat-label">Years Experience</span>
-          </div>
-          <div class="stat-item">
-            <span class="stat-number">50+</span>
-            <span class="stat-label">Projects Delivered</span>
-          </div>
-          <div class="stat-item">
-            <span class="stat-number">100%</span>
-            <span class="stat-label">Client Satisfaction</span>
-          </div>
-          <div class="stat-item">
-            <span class="stat-number">24/7</span>
-            <span class="stat-label">Support Available</span>
-          </div>
-        </div>
-      </div>
+<section class="block" id="ai">
+  <div class="wrap ai-grid">
+    <div><h2><span class="jewel" aria-hidden="true"></span>AI where it earns its place.</h2>
+      <ul class="uses" aria-label="What we build with AI">
+        <li>Agents that work inside your tools</li><li>Reading documents into clean data</li><li>Search and answers over your own files</li><li>Assistants inside your app</li><li>Forecasts and classification</li>
+      </ul></div>
+    <div class="tenets">
+      <div><strong>We measure before we ship.</strong><p>Every model gets a test set built from your real cases. You see the score, and the cases it gets wrong, before anyone relies on it.</p></div>
+      <div><strong>Your data stays yours.</strong><p>Models run in your cloud account, or through providers under your own contract. Nothing trains on your data unless you decide it should.</p></div>
+      <div><strong>If a rule does the job, we'll write the rule.</strong><p>Not every problem needs a model. We'll tell you which parts do, and build the rest the boring, reliable way.</p></div>
+      <div><strong>A person stays in the loop where it matters.</strong><p>When the model isn't sure, it says so and hands the case to someone on your team, like the two fields in the declaration above.</p></div>
     </div>
-  </section>
+  </div>
+</section>
 
-  <!-- Services Section -->
-  <section id="services" class="section">
-    <div class="container">
-      <div class="section-header">
-        <h2 class="section-title">Our Services</h2>
-        <p class="section-subtitle">
-          Comprehensive software development services tailored to enterprise requirements and modern technology standards.
-        </p>
-      </div>
-
-      <div class="services-grid">
-        <div class="service-card">
-          <div class="service-icon">📱</div>
-          <h3 class="service-title">iOS Application Development</h3>
-          <p class="service-description">
-            Native iOS applications built with SwiftUI, Combine, and modern architectural patterns. 
-            From concept to App Store deployment with enterprise-grade security and performance.
-          </p>
-          <div class="tech-stack">
-            <span class="tech-tag">Swift</span>
-            <span class="tech-tag">SwiftUI</span>
-            <span class="tech-tag">Combine</span>
-            <span class="tech-tag">Core Data</span>
-            <span class="tech-tag">CloudKit</span>
-          </div>
-        </div>
-
-        <div class="service-card">
-          <div class="service-icon">🌐</div>
-          <h3 class="service-title">Web Development</h3>
-          <p class="service-description">
-            Modern web applications using cutting-edge frameworks and technologies. 
-            Responsive, accessible, and performant solutions that scale with your business needs.
-          </p>
-          <div class="tech-stack">
-            <span class="tech-tag">React</span>
-            <span class="tech-tag">Next.js</span>
-            <span class="tech-tag">TypeScript</span>
-            <span class="tech-tag">Tailwind</span>
-            <span class="tech-tag">Node.js</span>
-          </div>
-        </div>
-
-        <div class="service-card">
-          <div class="service-icon">🤖</div>
-          <h3 class="service-title">AI & Machine Learning</h3>
-          <p class="service-description">
-            Integrate artificial intelligence and machine learning capabilities into your applications. 
-            From natural language processing to computer vision and predictive analytics.
-          </p>
-          <div class="tech-stack">
-            <span class="tech-tag">Python</span>
-            <span class="tech-tag">TensorFlow</span>
-            <span class="tech-tag">PyTorch</span>
-            <span class="tech-tag">OpenAI</span>
-            <span class="tech-tag">Hugging Face</span>
-          </div>
-        </div>
-
-        <div class="service-card">
-          <div class="service-icon">⚙️</div>
-          <h3 class="service-title">Backend Systems</h3>
-          <p class="service-description">
-            Robust, scalable backend architectures designed for high availability and performance. 
-            RESTful APIs, microservices, and cloud-native solutions.
-          </p>
-          <div class="tech-stack">
-            <span class="tech-tag">Node.js</span>
-            <span class="tech-tag">Python</span>
-            <span class="tech-tag">PostgreSQL</span>
-            <span class="tech-tag">MongoDB</span>
-            <span class="tech-tag">Docker</span>
-          </div>
-        </div>
-
-        <div class="service-card">
-          <div class="service-icon">☁️</div>
-          <h3 class="service-title">Cloud & DevOps</h3>
-          <p class="service-description">
-            Complete cloud infrastructure setup and DevOps pipeline implementation. 
-            Automated deployment, monitoring, and scaling solutions for enterprise applications.
-          </p>
-          <div class="tech-stack">
-            <span class="tech-tag">AWS</span>
-            <span class="tech-tag">Azure</span>
-            <span class="tech-tag">Kubernetes</span>
-            <span class="tech-tag">Terraform</span>
-            <span class="tech-tag">GitHub Actions</span>
-          </div>
-        </div>
-
-        <div class="service-card">
-          <div class="service-icon">🔒</div>
-          <h3 class="service-title">Enterprise Consulting</h3>
-          <p class="service-description">
-            Strategic technology consulting for digital transformation initiatives. 
-            Architecture review, technology selection, and implementation roadmaps.
-          </p>
-          <div class="tech-stack">
-            <span class="tech-tag">Architecture</span>
-            <span class="tech-tag">Security</span>
-            <span class="tech-tag">Performance</span>
-            <span class="tech-tag">Scalability</span>
-            <span class="tech-tag">Strategy</span>
-          </div>
-        </div>
-      </div>
+<section class="block" id="work">
+  <div class="wrap">
+    <div class="sec-head"><h2>Shipped, and on the bench</h2>
+      <p>One platform in production, and the products we are building in the lab right now. We walk through the code and the architecture on a call.</p></div>
+    <p class="ticks-legend"><span class="ticks" aria-hidden="true"><i class="on"></i><i class="on ai"></i><i class="on"></i><i class="on"></i></span> Four boxes, one per layer: data in, models (red), services, apps. A filled box is a layer we built. Each product uses only the layers it needs.</p>
+    <article class="case shipped"><div class="sector"><span class="label">In production</span><span class="ticks" aria-label="Layers built: 1, 3 and 4"><i class="on"></i><i></i><i class="on"></i><i class="on"></i></span></div>
+      <h3>Skulyma, a platform for private schools in Peru</h3>
+      <p>Each school gets its public website on its own domain and an intranet for grades, attendance and report cards, with parents following their children from the phone. Multi-school from day one, on AWS.</p>
+      <a class="btn btn-quiet" href="https://skulyma.com">Visit skulyma.com</a></article>
+    <div class="work">
+      <article class="case"><div class="sector"><span class="label">In the lab: customs</span><span class="ticks" aria-label="Layers built: 1, 2, 3 and 4"><i class="on"></i><i class="on ai"></i><i class="on"></i><i class="on"></i></span></div>
+        <h3>Import declarations, read by a model and prepared for filing</h3><p>The example at the top of this page: extraction of the declaration's fields, a review screen for the few a person should check, and the AWS infrastructure under it, written as code.</p></article>
+      <article class="case"><div class="sector"><span class="label">In the lab: veterinary clinics</span><span class="ticks" aria-label="Layers built: 3 and 4"><i></i><i></i><i class="on"></i><i class="on"></i></span></div>
+        <h3>One platform for many clinics, each with its own plan</h3><p>A serverless backend where every clinic keeps its data apart, switches modules on by plan, and its staff sign in to their own clinic.</p></article>
+      <article class="case"><div class="sector"><span class="label">In the lab: neighbourhood shops</span><span class="ticks" aria-label="Layers built: 3 and 4"><i></i><i></i><i class="on"></i><i class="on"></i></span></div>
+        <h3>A till for corner shops</h3><p>Selling, giving change and keeping stock on a cheap tablet by the door, for owners who have never used a point-of-sale system.</p></article>
+      <article class="case"><div class="sector"><span class="label">In the lab: investing</span><span class="ticks" aria-label="Layers built: 1, 3 and 4"><i class="on"></i><i></i><i class="on"></i><i class="on"></i></span></div>
+        <h3>A valuation tool that lays out each company on one sheet</h3><p>Financial statements pulled in and normalised, the valuation computed, and every company set on one page an investor can read in a minute.</p></article>
     </div>
-  </section>
+  </div>
+</section>
 
-  <!-- Technology Showcase -->
-  <section id="technologies" class="section">
-    <div class="container">
-      <div class="tech-showcase">
-        <h2 class="section-title">Technology Stack</h2>
-        <p class="section-subtitle">
-          We leverage industry-leading technologies to deliver cutting-edge solutions.
-        </p>
-        
-        <div class="tech-grid">
-          <div class="tech-item">
-            <div class="tech-logo">S</div>
-            <span class="tech-name">Swift</span>
-          </div>
-          <div class="tech-item">
-            <div class="tech-logo">R</div>
-            <span class="tech-name">React</span>
-          </div>
-          <div class="tech-item">
-            <div class="tech-logo">N</div>
-            <span class="tech-name">Node.js</span>
-          </div>
-          <div class="tech-item">
-            <div class="tech-logo">P</div>
-            <span class="tech-name">Python</span>
-          </div>
-          <div class="tech-item">
-            <div class="tech-logo">T</div>
-            <span class="tech-name">TypeScript</span>
-          </div>
-          <div class="tech-item">
-            <div class="tech-logo">A</div>
-            <span class="tech-name">AWS</span>
-          </div>
-          <div class="tech-item">
-            <div class="tech-logo">D</div>
-            <span class="tech-name">Docker</span>
-          </div>
-          <div class="tech-item">
-            <div class="tech-logo">K</div>
-            <span class="tech-name">Kubernetes</span>
-          </div>
-        </div>
-      </div>
+<section class="block" id="process">
+  <div class="wrap">
+    <div class="sec-head"><h2>How we work</h2><p>Small on purpose: a few projects at a time. You work directly with Mariano Cornejo, building software since 2013, from the first call to the last deploy (<a href="https://github.com/MarianoCornejo">GitHub</a>).</p></div>
+    <div class="steps">
+      <div class="step"><span class="n">1</span><h3>A call about the problem</h3><p>Forty-five minutes, no slides. You talk to the engineer who would build it.</p></div>
+      <div class="step"><span class="n">2</span><h3>A written plan</h3><p>Within a week: the scope, the layers involved, the risks and a fixed price for the first slice.</p></div>
+      <div class="step"><span class="n">3</span><h3>Slices you can use</h3><p>Every two weeks something runs in your environment with your data, not in a demo.</p></div>
+      <div class="step"><span class="n">4</span><h3>Yours from day one</h3><p>The code lives in your repository and the infrastructure in your cloud account.</p></div>
     </div>
-  </section>
+  </div>
+</section>
 
-  <!-- Contact Section -->
-  <section id="contact" class="section">
-    <div class="container">
-      <div class="section-header">
-        <h2 class="section-title">Let's Build Something Amazing</h2>
-        <p class="section-subtitle">
-          Ready to transform your ideas into enterprise-grade software solutions? 
-          Let's discuss your project requirements and create something exceptional together.
-        </p>
-      </div>
+<section class="block">
+  <div class="wrap since">
+    <h2>Building since 2013.</h2>
+    <div>
+      <p>Thirteen years of software that has to work on Monday morning: native iOS apps, web platforms, backends and cloud, and lately, the models in the middle.</p>
+      <p class="tools">Swift, SwiftUI, TypeScript, React, Next.js, Node.js, Python, PostgreSQL, DynamoDB, AWS, Terraform, Kubernetes, PyTorch, OpenAI</p></div>
+  </div>
+</section>
 
-      <div class="contact-content">
-        <form class="contact-form" action="mailto:mcornejo@abstraxlab.com" method="get" enctype="text/plain">
-          <div class="form-group">
-            <label for="name" class="form-label">Full Name</label>
-            <input type="text" id="name" name="name" class="form-input" required>
-          </div>
-          
-          <div class="form-group">
-            <label for="email" class="form-label">Email Address</label>
-            <input type="email" id="email" name="email" class="form-input" required>
-          </div>
-          
-          <div class="form-group">
-            <label for="company" class="form-label">Company</label>
-            <input type="text" id="company" name="company" class="form-input">
-          </div>
-          
-          <div class="form-group">
-            <label for="message" class="form-label">Project Details</label>
-            <textarea id="message" name="body" class="form-textarea" 
-                      placeholder="Tell us about your project requirements, timeline, and goals..." required></textarea>
-          </div>
-          
-          <button type="submit" class="btn btn-primary">Send Message</button>
-        </form>
+<section class="block contact" id="contact">
+  <div class="wrap grid">
+    <div><h2>Describe your problem.</h2>
+      <a class="btn btn-primary js-mail" href="mailto:mcornejo@abstraxlab.com?subject=Problem%20description&amp;body=What%27s%20messy%20today%3A%0D%0A%0D%0AWho%20suffers%20it%3A%0D%0A%0D%0AWhat%20done%20looks%20like%3A%0D%0A%0D%0ACompany%3A%20">Describe your problem</a>
+      <div class="mail"><span class="hint">Opens your email app.</span> Or write to <a href="mailto:mcornejo@abstraxlab.com">mcornejo@abstraxlab.com</a>
+        <button class="btn btn-quiet copy js-copy" type="button">Copy</button><span class="copied-msg" role="status" aria-live="polite"></span></div></div>
+    <div><p class="muted" style="margin-bottom:var(--space-4)">A few lines is enough. We answer within two working days.</p>
+      <ul><li><strong>What's messy today:</strong> the documents, the spreadsheet, the step people dread.</li>
+        <li><strong>Who suffers it:</strong> your team, your customers, or both.</li>
+        <li><strong>What done looks like:</strong> the moment you'd call it fixed.</li></ul></div>
+  </div>
+</section>
+</main>
 
-        <div style="margin-top: 3rem; padding-top: 2rem; border-top: 1px solid var(--border-color);">
-          <p style="color: var(--text-secondary); margin-bottom: 1rem;">
-            Prefer direct contact?
-          </p>
-          <p>
-            <strong>Email:</strong> 
-            <a href="mailto:mcornejo@abstraxlab.com" style="color: var(--accent-blue); text-decoration: none;">
-              mcornejo@abstraxlab.com
-            </a>
-          </p>
-        </div>
-      </div>
-    </div>
-  </section>
+<footer><div class="wrap ft">
+  <span>© 2026 AbstraX Lab</span>
+  <nav aria-label="Footer"><a href="#services">Services</a><a href="#ai">AI approach</a><a href="#work">Work</a><a href="#process">Process</a><a href="#contact">Contact</a></nav>
+  <a class="right" href="mailto:mcornejo@abstraxlab.com" style="color:var(--text-muted)">mcornejo@abstraxlab.com</a>
+</div></footer>
 
-  <!-- Footer -->
-  <footer>
-    <div class="container">
-      <div class="footer-content">
-        <div class="footer-section">
-          <h3>AbstraX Lab</h3>
-          <p>Enterprise software solutions with 11+ years of proven expertise.</p>
-        </div>
-        
-        <div class="footer-section">
-          <h3>Services</h3>
-          <p><a href="#services">iOS Development</a></p>
-          <p><a href="#services">Web Development</a></p>
-          <p><a href="#services">AI & Machine Learning</a></p>
-          <p><a href="#services">Backend Systems</a></p>
-        </div>
-        
-        <div class="footer-section">
-          <h3>Contact</h3>
-          <p><a href="mailto:mcornejo@abstraxlab.com">mcornejo@abstraxlab.com</a></p>
-          <p>Enterprise Software Consulting</p>
-        </div>
-      </div>
-      
-      <div class="footer-bottom">
-        <p>&copy; 2025 AbstraX Lab. All rights reserved. | Innovative Software Solutions</p>
-      </div>
-    </div>
-  </footer>
-
-  <script>
-    // Progress Bar Animation
-    function updateProgressBar() {
-      const scrollTop = window.pageYOffset;
-      const docHeight = document.body.scrollHeight - window.innerHeight;
-      const scrollPercent = scrollTop / docHeight;
-      document.getElementById('progressBar').style.transform = `scaleX(${scrollPercent})`;
-    }
-
-    // Smooth scroll for navigation links
-    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-      anchor.addEventListener('click', function (e) {
-        e.preventDefault();
-        const targetId = this.getAttribute('href').substring(1);
-        const targetElement = document.getElementById(targetId);
-        if (targetElement) {
-          const headerHeight = document.querySelector('header').offsetHeight;
-          const targetPosition = targetElement.offsetTop - headerHeight - 20;
-          window.scrollTo({
-            top: targetPosition,
-            behavior: 'smooth'
-          });
-        }
-      });
+<script>
+(function(){
+  // Copy email
+  document.querySelectorAll('.js-copy').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var msg=btn.nextElementSibling, addr='mcornejo@abstraxlab.com';
+      function ok(){btn.textContent='Copied';msg.textContent='';setTimeout(function(){btn.textContent='Copy'},2000)}
+      function fail(){msg.textContent="Couldn't copy. Select the address and copy it.";}
+      if(navigator.clipboard){navigator.clipboard.writeText(addr).then(ok,fail)}else{fail()}
     });
-
-    // Intersection Observer for animations
-    const observerOptions = {
-      threshold: 0.1,
-      rootMargin: '0px 0px -50px 0px'
-    };
-
-    const observer = new IntersectionObserver((entries) => {
-      entries.forEach(entry => {
-        if (entry.isIntersecting) {
-          entry.target.classList.add('fade-in-up');
-        }
-      });
-    }, observerOptions);
-
-    // Observe service cards and other elements
-    document.querySelectorAll('.service-card, .stat-item, .tech-item').forEach(el => {
-      observer.observe(el);
-    });
-
-    // Event listeners
-    window.addEventListener('scroll', updateProgressBar);
-    window.addEventListener('load', updateProgressBar);
-
-    // Form enhancement
-    const form = document.querySelector('.contact-form');
-    if (form) {
-      form.addEventListener('submit', function(e) {
-        // Basic form validation could be added here
-        console.log('Form submitted');
-      });
-    }
-
-    // Header background on scroll
-    let lastScrollY = window.scrollY;
-    window.addEventListener('scroll', () => {
-      const header = document.querySelector('header');
-      if (window.scrollY > 100) {
-        header.style.background = 'rgba(26, 26, 26, 0.98)';
-      } else {
-        header.style.background = 'rgba(26, 26, 26, 0.95)';
-      }
-      lastScrollY = window.scrollY;
-    });
-  </script>
+  });
+  // Exploded stack: driven by native scroll, resting state (p=1) is the default
+  var stage=document.getElementById('stage'), stack=document.getElementById('stack');
+  var mq=window.matchMedia('(min-width:761px) and (prefers-reduced-motion:no-preference)');
+  function mode(){document.documentElement.classList.toggle('js-stage',mq.matches)}
+  function update(){
+    mode();
+    if(!mq.matches){stack.style.setProperty('--p',1);return}
+    var r=stage.getBoundingClientRect(), travel=stage.offsetHeight-window.innerHeight;
+    var p=Math.min(1,Math.max(0,(-r.top)/(travel*0.92)));
+    stack.style.setProperty('--p',p.toFixed(3));
+  }
+  window.addEventListener('scroll',update,{passive:true});window.addEventListener('resize',update);
+  mq.addEventListener&&mq.addEventListener('change',update);update();
+})();
+</script>
 </body>
 </html>
