@@ -63,14 +63,14 @@
     ],
     "review": {
       "independent": true,
-      "rounds": 3,
+      "rounds": 6,
       "clean": false,
       "findings": [
         {
           "finding": "Selected work too thin and anonymous to convince a sceptical CTO",
           "severity": "blocking",
           "status": "fixed",
-          "resolution": "Owner confirmed no clients: section rebuilt as 'Shipped, and on the bench' with Skulyma in production (linked) and lab products labelled as such; engineer named in hero and process with GitHub link"
+          "resolution": "Owner confirmed no clients: section rebuilt as 'Shipped, and on the bench' with Skulyma in production (linked) and lab products labelled as such; owner 2026-11-29: company framing, no founder named"
         },
         {
           "finding": "Desktop hero at rest: only layer 01 visible, empty right column",
@@ -112,7 +112,7 @@
           "finding": "Since 2013 not in the hero",
           "severity": "should",
           "status": "fixed",
-          "resolution": "Lede: 'an independent studio, building software since 2013'"
+          "resolution": "Lede: 'a software company, building since 2013'"
         },
         {
           "finding": "Hero example reads as a client case",
@@ -169,16 +169,58 @@
           "resolution": "This is the start of the performance (foundation §3 Behaviour): the closed stack is what scrolling opens; all four names and leads are visible at rest, and phone/reduced motion show it fully open"
         },
         {
-          "finding": "No face or LinkedIn behind Mariano Cornejo",
+          "finding": "No face or LinkedIn behind the company",
           "severity": "should",
           "status": "kept",
-          "resolution": "A portrait and LinkedIn are the owner's to supply; GitHub link added. Open item for the owner"
+          "resolution": "Owner 2026-11-29: no founder named or pictured. Company trust instead: Skulyma live, since 2013, lab work labelled; company location/legal name/LinkedIn page are open items for the owner"
         },
         {
           "finding": "'Skip to services' visible link looks like debug UI",
           "severity": "minor",
           "status": "kept",
           "resolution": "Accessibility floor for a pinned stage: a visible way past it"
+        },
+        {
+          "finding": "Reframe 2026-11-29 (owner: a software company, not one person; AI is one line of work). Services was an AI pipeline (data/models/services/apps), so web and mobile were not headings",
+          "severity": "should",
+          "status": "fixed",
+          "resolution": "'What we build': Web platforms, Mobile apps, Backends and cloud, AI-powered software (jewel), Also: Second opinions. Nav reordered Services, Work, AI, Process; AI section moved after Work"
+        },
+        {
+          "finding": "Work legend 'four boxes' confused with the 'four lines'; legend words differed from the hero layers; Input meant two things",
+          "severity": "should",
+          "status": "fixed",
+          "resolution": "Legend names the hero's layers verbatim, says 'not the four lines of work above' and defines a built input layer as pulling the data in and cleaning it"
+        },
+        {
+          "finding": "Skulyma ticks claimed an input layer its copy does not describe",
+          "severity": "should",
+          "status": "fixed",
+          "resolution": "Skulyma now marks service and app only"
+        },
+        {
+          "finding": "Hero caption touched the tilted stack at 1280 and called the scan 'software'",
+          "severity": "should",
+          "status": "fixed",
+          "resolution": "Caption raised 28px; 'One example from our AI line, built in the lab, not for a client: an import declaration and the software built around it.'"
+        },
+        {
+          "finding": "Personal address mcornejo@ reads as one person's inbox; no location, legal name or company profile",
+          "severity": "should",
+          "status": "kept",
+          "resolution": "Owner decision pending: generic alias (hello@), city/legal name, LinkedIn company page. Not invented"
+        },
+        {
+          "finding": "'Thirteen years' goes stale; Copy success silent to screen readers; 'AI' jump link 27px wide",
+          "severity": "minor",
+          "status": "fixed",
+          "resolution": "Count removed; status says 'Address copied'; jump links min-width 44px"
+        },
+        {
+          "finding": "No Contact in desktop header nav; 'On this page' second line indent; Copy button style differs hero vs contact",
+          "severity": "minor",
+          "status": "kept",
+          "resolution": "Header CTA is the contact action at every scroll position; the others are cosmetic"
         }
       ]
     },
@@ -233,10 +275,10 @@
         "invoicing fintech"
       ],
       "verdict": "in_register",
-      "resolution": "Round 3 reader: 'software company for operations' / 'one-person consultancy'. Rounds 1-2 read 'legal/document processing' because of the receiving stamp and hand-inked total; both cut and the start state changed to the closed stack (app on top)."
+      "resolution": "Round 3 reader: 'software company for operations' / 'one-person consultancy'. Rounds 1-2 read 'legal/document processing' because of the receiving stamp and hand-inked total; both cut and the start state changed to the closed stack (app on top). Round 4 (2026-11-29, after the company reframe): 'freelance developer/consultant building operations tools', premium; read as one person because of the inline personal address, four nav items and no team/proof strip. Category in register; the solo read depends on owner items (generic address, location/legal name), logged as kept."
     },
     "independent": true,
-    "product_guess": "A small senior software studio that builds AI systems, the backends that run them and apps, for businesses with messy operational data",
+    "product_guess": "A small software company building web platforms, mobile apps, backends and AI-powered software; AI is one service among several",
     "findings": [
       {
         "finding": "Remembered tomorrow: the stack turning a declaration into model, API and app; the layer bars with the model in red",
@@ -261,6 +303,10 @@
       {
         "finding": "Q7 belief: 'they build the whole AI pipeline, from scanned paperwork to the app, and tell you when a rule beats AI'",
         "resolution": "Matches the Statement"
+      },
+      {
+        "finding": "Cold read 2026-11-29: 'says company, feels like a founder plus contractors': personal address, no names, no city; AI read correctly as one service among several",
+        "resolution": "Copy reframed; remaining signals are owner decisions (address alias, location, legal name)"
       }
     ]
   },
@@ -478,7 +524,7 @@
     }
   ],
   "inputs": {
-    "foundation.md": "524c9f267220808c",
-    "specs/landing.md": "54ec9bc1419dce1b"
+    "foundation.md": "99e6c362896d0ffe",
+    "specs/landing.md": "16f145401ce4f4e8"
   }
 }
