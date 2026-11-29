@@ -116,3 +116,7 @@ cards on parents' phones). Layer 02 is **Logic** ("What decides"); its jewel is 
 exists and is used only where it pays off ("Here, rules are enough"). Work ticks: input, logic (red =
 the logic uses AI), service, app. Services = Web platforms, Mobile apps, Backends and cloud,
 AI-powered software; nav Services · Work · AI · Process.
+Revision 2 (same day, owner: "too technical for marketing"): the hero example speaks the buyer's
+language. Layers are 01 Today / 02 Rules / 03 Behind the scenes / 04 Result, with leads "What you have
+today / What we automate / What runs on its own / What people see"; no code, no endpoint, no mono
+type in the stack. The Work legend uses the same four words.

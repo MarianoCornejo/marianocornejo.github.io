@@ -88,7 +88,7 @@ nav.top a:hover{color:var(--text)}
 .stamp{position:absolute;right:14px;top:12px;border:1.5px solid var(--stamp);color:var(--stamp);padding:0 6px;transform:rotate(-6deg);font-weight:700;font-size:13px;opacity:.85;font-stretch:125%;letter-spacing:.05em}
 .l1 .jewel{margin-right:6px}
 .l1 .jewel{background:transparent;box-shadow:inset 0 0 0 2px var(--jewel)}
-.l2{font-family:var(--mono);font-size:14px}
+.l2{font-size:15px}
 .l2 .k{font-family:var(--font)}
 .l3{width:calc(58% - var(--p) * 20%);left:calc(4% + var(--p) * 10%);box-shadow:0 -1px 0 #F4F1EB;background:#F4F1EB;color:var(--paper-muted);border-color:#F4F1EB}
 .l3 .k{color:var(--paper-muted)} .l3 strong{color:var(--paper-ink);font-size:17px}
@@ -228,20 +228,20 @@ footer{border-top:1px solid var(--line);padding:var(--space-6) 0 var(--space-7);
       <nav class="jump" aria-label="On this page"><span>On this page:</span><a href="#services">Services</a><a href="#work">Work</a><a href="#ai">AI</a><a href="#process">Process</a><a href="#contact">Contact</a></nav>
       <a class="skip" href="#services">Skip to services</a>
     </div>
-    <figure class="stack" id="stack" aria-label="Example: a school's end-of-term grades taken apart into the four layers of software around them">
-      <div class="layer l0" style="--i:0"><span class="k label" data-lead="What you have">01 Input</span>
-        <strong>Grade sheets</strong> from 14 teachers<br>Term 2, 486 students<br>3 spreadsheets still missing a grade</div>
-      <div class="layer l1" style="--i:1"><span class="k label" data-lead="What decides"><span class="jewel" aria-hidden="true"></span>02 Logic</span>
-        <strong>Averages, passing marks, attendance</strong><br>The school's own rules, written as code<br>AI only where it pays off. Here, rules are enough.</div>
-      <div class="layer l2" style="--i:2"><span class="k label" data-lead="What runs it">03 Service</span>
-        <strong>POST /report-cards → 201</strong><br>483 generated, audited, 1.8 s</div>
-      <div class="layer l3" style="--i:3"><span class="k label" data-lead="What people touch">04 App</span>
-        <strong>Report cards published</strong><br>Parents notified on their phones<span class="chk">483 report cards ready<br>3 waiting for a teacher's grade</span></div>
-      <div class="lead" style="--i:0"><b>01</b>What you have</div>
-      <div class="lead" style="--i:1"><b>02</b>What decides</div>
-      <div class="lead" style="--i:2"><b>03</b>What runs it</div>
-      <div class="lead" style="--i:3"><b>04</b>What people touch</div>
-      <figcaption class="cap">An illustrative example, not a client project: a school's end-of-term grades and the software built around them.</figcaption>
+    <figure class="stack" id="stack" aria-label="Example: a school's report cards, from teachers' spreadsheets to parents' phones">
+      <div class="layer l0" style="--i:0"><span class="k label" data-lead="What you have today">01 Today</span>
+        <strong>14 spreadsheets</strong> from teachers<br>Copied by hand into report cards<br>Two weeks of work every term</div>
+      <div class="layer l1" style="--i:1"><span class="k label" data-lead="What we automate"><span class="jewel" aria-hidden="true"></span>02 Rules</span>
+        <strong>Averages and passing marks</strong><br>Calculated the same way, every time<br>AI only where it truly helps</div>
+      <div class="layer l2" style="--i:2"><span class="k label" data-lead="What runs on its own">03 Behind the scenes</span>
+        <strong>Runs by itself in the cloud</strong><br>Backed up, secure, always on</div>
+      <div class="layer l3" style="--i:3"><span class="k label" data-lead="What people see">04 Result</span>
+        <strong>Report cards ready in minutes</strong><br>Parents get them on their phone<span class="chk">483 report cards ready<br>3 waiting for a teacher's grade</span></div>
+      <div class="lead" style="--i:0"><b>01</b>What you have today</div>
+      <div class="lead" style="--i:1"><b>02</b>What we automate</div>
+      <div class="lead" style="--i:2"><b>03</b>What runs on its own</div>
+      <div class="lead" style="--i:3"><b>04</b>What people see</div>
+      <figcaption class="cap">An illustrative example: a school's report cards, from teachers' spreadsheets to parents' phones.</figcaption>
     </figure>
   </div>
 </div>
@@ -264,19 +264,19 @@ footer{border-top:1px solid var(--line);padding:var(--space-6) 0 var(--space-7);
   <div class="wrap">
     <div class="sec-head"><h2>Shipped, and on the bench</h2>
       <p>One platform in production, and the products we are building in the lab right now. We walk through the code and the architecture on a call.</p></div>
-    <p class="ticks-legend"><span class="ticks" aria-hidden="true"><i class="on"></i><i class="on ai"></i><i class="on"></i><i class="on"></i></span> Four boxes, one per layer of the example at the top (not the four lines of work above): input, logic, service, app. Red means the logic uses AI. A filled box is a layer we built; for input, that means pulling the data in and cleaning it.</p>
-    <article class="case shipped"><div class="sector"><span class="label">In production</span><span class="ticks" aria-label="Layers built: logic, service and app"><i></i><i class="on"></i><i class="on"></i><i class="on"></i></span></div>
+    <p class="ticks-legend"><span class="ticks" aria-hidden="true"><i class="on"></i><i class="on ai"></i><i class="on"></i><i class="on"></i></span> Four boxes, the same four as the example at the top: your data, the rules, what runs behind the scenes, and what people see. A filled box is a part we built. Red means the rules use AI.</p>
+    <article class="case shipped"><div class="sector"><span class="label">In production</span><span class="ticks" aria-label="Built: rules, behind the scenes and what people see"><i></i><i class="on"></i><i class="on"></i><i class="on"></i></span></div>
       <h3>Skulyma, a platform for private schools in Peru</h3>
       <p>Each school gets its public website on its own domain and an intranet for grades, attendance and report cards, with parents following their children from the phone. Multi-school from day one, on AWS.</p>
       <a class="btn btn-quiet" href="https://skulyma.com">Visit skulyma.com</a></article>
     <div class="work">
-      <article class="case"><div class="sector"><span class="label">In the lab: customs</span><span class="ticks" aria-label="Layers built: input, logic with AI, service and app"><i class="on"></i><i class="on ai"></i><i class="on"></i><i class="on"></i></span></div>
+      <article class="case"><div class="sector"><span class="label">In the lab: customs</span><span class="ticks" aria-label="Built: data, rules with AI, behind the scenes and what people see"><i class="on"></i><i class="on ai"></i><i class="on"></i><i class="on"></i></span></div>
         <h3>Import declarations, read by a model and prepared for filing</h3><p>Extraction of the declaration's fields by a model, a review screen for the few a person should check, and the AWS infrastructure under it, written as code.</p></article>
-      <article class="case"><div class="sector"><span class="label">In the lab: veterinary clinics</span><span class="ticks" aria-label="Layers built: logic, service and app"><i></i><i class="on"></i><i class="on"></i><i class="on"></i></span></div>
+      <article class="case"><div class="sector"><span class="label">In the lab: veterinary clinics</span><span class="ticks" aria-label="Built: rules, behind the scenes and what people see"><i></i><i class="on"></i><i class="on"></i><i class="on"></i></span></div>
         <h3>One platform for many clinics, each with its own plan</h3><p>A serverless backend where every clinic keeps its data apart, switches modules on by plan, and its staff sign in to their own clinic.</p></article>
-      <article class="case"><div class="sector"><span class="label">In the lab: neighbourhood shops</span><span class="ticks" aria-label="Layers built: logic, service and app"><i></i><i class="on"></i><i class="on"></i><i class="on"></i></span></div>
+      <article class="case"><div class="sector"><span class="label">In the lab: neighbourhood shops</span><span class="ticks" aria-label="Built: rules, behind the scenes and what people see"><i></i><i class="on"></i><i class="on"></i><i class="on"></i></span></div>
         <h3>A till for corner shops</h3><p>Selling, giving change and keeping stock on a cheap tablet by the door, for owners who have never used a point-of-sale system.</p></article>
-      <article class="case"><div class="sector"><span class="label">In the lab: investing</span><span class="ticks" aria-label="Layers built: input, logic, service and app"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span></div>
+      <article class="case"><div class="sector"><span class="label">In the lab: investing</span><span class="ticks" aria-label="Built: data, rules, behind the scenes and what people see"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span></div>
         <h3>A valuation tool that lays out each company on one sheet</h3><p>Financial statements pulled in and normalised, the valuation computed, and every company set on one page an investor can read in a minute.</p></article>
     </div>
   </div>
