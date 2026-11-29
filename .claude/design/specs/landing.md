@@ -122,3 +122,4 @@ today / What we automate / What runs on its own / What people see"; no code, no 
 type in the stack. The Work legend uses the same four words.
 Revision 3: Services rows in plain business language, technology lists removed from the rows (the tool list stays only under 'Building since 2013').
 Revision 4: AI, Process and Work copy in plain business language (no model/test set/slice/repository/serverless jargon).
+Revision 5 (owner: the school example read as 'we only do schools'): the hero shows the general path from idea to product, as a thought process: 01 Your idea (What you bring) / 02 Refined (We shape it; hollow jewel: where AI helps, and where it doesn't) / 03 Built (We build it) / 04 Your product (You launch it). Caption 'How an idea becomes a product with us.' The Work tick legend stands on its own (data, rules, behind the scenes, what people see).
