@@ -120,3 +120,4 @@ Revision 2 (same day, owner: "too technical for marketing"): the hero example sp
 language. Layers are 01 Today / 02 Rules / 03 Behind the scenes / 04 Result, with leads "What you have
 today / What we automate / What runs on its own / What people see"; no code, no endpoint, no mono
 type in the stack. The Work legend uses the same four words.
+Revision 3: Services rows in plain business language, technology lists removed from the rows (the tool list stays only under 'Building since 2013').
