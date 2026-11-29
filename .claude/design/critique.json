@@ -207,8 +207,8 @@
         {
           "finding": "Personal address mcornejo@ reads as one person's inbox; no location, legal name or company profile",
           "severity": "should",
-          "status": "kept",
-          "resolution": "Owner decision pending: generic alias (hello@), city/legal name, LinkedIn company page. Not invented"
+          "status": "fixed",
+          "resolution": "Owner created the alias contact@abstraxlab.com (2026-11-29); all 11 occurrences (mailtos, visible links, copy script, footer, JSON-LD) now use it. Location, legal name and company LinkedIn remain open owner items"
         },
         {
           "finding": "'Thirteen years' goes stale; Copy success silent to screen readers; 'AI' jump link 27px wide",
