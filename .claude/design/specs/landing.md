@@ -79,7 +79,7 @@ smooth unless reduced motion.
 
 | stretch | what holds | what moves | what it shows | at rest / motion off | phone | assets |
 |---|---|---|---|---|---|---|
-| Stage (desktop ≥761 px, motion allowed) | hero text + CTA (sticky, 100vh−64) | the four layers separate from a closed stack (26 px apart) to 126 px apart; lower layers' contents and leads appear in order; layer 04 narrows and steps right; jewel fills | the messy input becomes a system: data, model, service, app, built by one studio | fully exploded, all leads visible | no pin, exploded column | CSS only |
+| Stage (desktop ≥761 px, motion allowed) | hero text + CTA (sticky, 100vh−64) | the four layers separate from a closed stack (26 px apart) to 126 px apart; lower layers' contents and leads appear in order; layer 04 narrows and steps right | the messy input becomes a system: data, model, service, app, built by one studio | fully exploded, all leads visible | no pin, exploded column | CSS only |
 
 Peak: the only stretch, 220vh tall = 1.2 screenfuls of travel; the stack holds the right 7/12
 columns, 640 px tall. Change starts when the stage's top reaches the header (p=0) and ends at 92% of
@@ -108,3 +108,11 @@ email wraps on its own line at 390.
 **What this improves over the current**: broken mailto form → prefilled mailto + copyable address;
 9 screenfuls to contact → 1 tap; unattributable stats and fake logos → a dated company, live product;
 AI one-of-six → the centre layer with its own section.
+
+## 12. Revision 2026-11-29 — company framing
+Owner: AbstraX Lab is a software company; AI is one of four lines of work. The hero example changed
+from an AI customs pipeline to an illustrative school case (grade sheets → logic → service → report
+cards on parents' phones). Layer 02 is **Logic** ("What decides"); its jewel is hollow: the AI slot
+exists and is used only where it pays off ("Here, rules are enough"). Work ticks: input, logic (red =
+the logic uses AI), service, app. Services = Web platforms, Mobile apps, Backends and cloud,
+AI-powered software; nav Services · Work · AI · Process.

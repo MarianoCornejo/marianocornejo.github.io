@@ -221,6 +221,12 @@
           "severity": "minor",
           "status": "kept",
           "resolution": "Header CTA is the contact action at every scroll position; the others are cosmetic"
+        },
+        {
+          "finding": "Owner 2026-11-29: the hero still said 'AI company' ('What the model reads') while the page says software company",
+          "severity": "should",
+          "status": "fixed",
+          "resolution": "Hero example is now a general software case (school grades to report cards); layer 02 'Logic' with a hollow jewel: AI only where it pays off. Ticks and legend follow; customs case and AI tenet no longer point to the hero"
         }
       ]
     },
@@ -525,6 +531,6 @@
   ],
   "inputs": {
     "foundation.md": "99e6c362896d0ffe",
-    "specs/landing.md": "16f145401ce4f4e8"
+    "specs/landing.md": "7ff2fb413e5c60f2"
   }
 }

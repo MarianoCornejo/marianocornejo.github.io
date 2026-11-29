@@ -87,7 +87,7 @@ nav.top a:hover{color:var(--text)}
 .l0 .hand{font-style:italic;color:#2B4A8A}
 .stamp{position:absolute;right:14px;top:12px;border:1.5px solid var(--stamp);color:var(--stamp);padding:0 6px;transform:rotate(-6deg);font-weight:700;font-size:13px;opacity:.85;font-stretch:125%;letter-spacing:.05em}
 .l1 .jewel{margin-right:6px}
-.l1 .jewel{background:color-mix(in oklab,var(--jewel) calc(var(--p) * 100%),var(--line-strong))}
+.l1 .jewel{background:transparent;box-shadow:inset 0 0 0 2px var(--jewel)}
 .l2{font-family:var(--mono);font-size:14px}
 .l2 .k{font-family:var(--font)}
 .l3{width:calc(58% - var(--p) * 20%);left:calc(4% + var(--p) * 10%);box-shadow:0 -1px 0 #F4F1EB;background:#F4F1EB;color:var(--paper-muted);border-color:#F4F1EB}
@@ -228,20 +228,20 @@ footer{border-top:1px solid var(--line);padding:var(--space-6) 0 var(--space-7);
       <nav class="jump" aria-label="On this page"><span>On this page:</span><a href="#services">Services</a><a href="#work">Work</a><a href="#ai">AI</a><a href="#process">Process</a><a href="#contact">Contact</a></nav>
       <a class="skip" href="#services">Skip to services</a>
     </div>
-    <figure class="stack" id="stack" aria-label="Example: one import declaration taken apart into the four layers we built for it">
+    <figure class="stack" id="stack" aria-label="Example: a school's end-of-term grades taken apart into the four layers of software around them">
       <div class="layer l0" style="--i:0"><span class="k label" data-lead="What you have">01 Input</span>
-        <strong>Import declaration</strong>, scanned, 4 pages<br>Consignee: Andes Imports SAC<br>CIF value: USD 18,420.00</div>
-      <div class="layer l1" style="--i:1"><span class="k label" data-lead="What the model reads"><span class="jewel" aria-hidden="true"></span>02 Model</span>
-        <strong>37 fields read</strong> in 4.1 s<br>Tariff code 8471.30.00, confidence 0.94<br>2 fields sent to a person to check</div>
+        <strong>Grade sheets</strong> from 14 teachers<br>Term 2, 486 students<br>3 spreadsheets still missing a grade</div>
+      <div class="layer l1" style="--i:1"><span class="k label" data-lead="What decides"><span class="jewel" aria-hidden="true"></span>02 Logic</span>
+        <strong>Averages, passing marks, attendance</strong><br>The school's own rules, written as code<br>AI only where it pays off. Here, rules are enough.</div>
       <div class="layer l2" style="--i:2"><span class="k label" data-lead="What runs it">03 Service</span>
-        <strong>POST /declarations → 201</strong><br>queued, audited, 212 ms</div>
-      <div class="layer l3" style="--i:3"><span class="k label" data-lead="What your team touches">04 App</span>
-        <strong>Ready to file</strong><br>Declaration 118-2026-004512<span class="chk">35 fields checked<br>2 fields waiting for a person</span></div>
+        <strong>POST /report-cards → 201</strong><br>483 generated, audited, 1.8 s</div>
+      <div class="layer l3" style="--i:3"><span class="k label" data-lead="What people touch">04 App</span>
+        <strong>Report cards published</strong><br>Parents notified on their phones<span class="chk">483 report cards ready<br>3 waiting for a teacher's grade</span></div>
       <div class="lead" style="--i:0"><b>01</b>What you have</div>
-      <div class="lead" style="--i:1"><b>02</b>What the model reads</div>
+      <div class="lead" style="--i:1"><b>02</b>What decides</div>
       <div class="lead" style="--i:2"><b>03</b>What runs it</div>
-      <div class="lead" style="--i:3"><b>04</b>What your team touches</div>
-      <figcaption class="cap">One example from our AI line, built in the lab, not for a client: an import declaration and the software built around it.</figcaption>
+      <div class="lead" style="--i:3"><b>04</b>What people touch</div>
+      <figcaption class="cap">An illustrative example, not a client project: a school's end-of-term grades and the software built around them.</figcaption>
     </figure>
   </div>
 </div>
@@ -264,19 +264,19 @@ footer{border-top:1px solid var(--line);padding:var(--space-6) 0 var(--space-7);
   <div class="wrap">
     <div class="sec-head"><h2>Shipped, and on the bench</h2>
       <p>One platform in production, and the products we are building in the lab right now. We walk through the code and the architecture on a call.</p></div>
-    <p class="ticks-legend"><span class="ticks" aria-hidden="true"><i class="on"></i><i class="on ai"></i><i class="on"></i><i class="on"></i></span> Four boxes, one per layer of the example at the top (not the four lines of work above): input, model (red), service, app. A filled box is a layer we built; for input, that means pulling the data in and cleaning it.</p>
-    <article class="case shipped"><div class="sector"><span class="label">In production</span><span class="ticks" aria-label="Layers built: service and app"><i></i><i></i><i class="on"></i><i class="on"></i></span></div>
+    <p class="ticks-legend"><span class="ticks" aria-hidden="true"><i class="on"></i><i class="on ai"></i><i class="on"></i><i class="on"></i></span> Four boxes, one per layer of the example at the top (not the four lines of work above): input, logic, service, app. Red means the logic uses AI. A filled box is a layer we built; for input, that means pulling the data in and cleaning it.</p>
+    <article class="case shipped"><div class="sector"><span class="label">In production</span><span class="ticks" aria-label="Layers built: logic, service and app"><i></i><i class="on"></i><i class="on"></i><i class="on"></i></span></div>
       <h3>Skulyma, a platform for private schools in Peru</h3>
       <p>Each school gets its public website on its own domain and an intranet for grades, attendance and report cards, with parents following their children from the phone. Multi-school from day one, on AWS.</p>
       <a class="btn btn-quiet" href="https://skulyma.com">Visit skulyma.com</a></article>
     <div class="work">
-      <article class="case"><div class="sector"><span class="label">In the lab: customs</span><span class="ticks" aria-label="Layers built: input, model, service and app"><i class="on"></i><i class="on ai"></i><i class="on"></i><i class="on"></i></span></div>
-        <h3>Import declarations, read by a model and prepared for filing</h3><p>The example at the top of this page: extraction of the declaration's fields, a review screen for the few a person should check, and the AWS infrastructure under it, written as code.</p></article>
-      <article class="case"><div class="sector"><span class="label">In the lab: veterinary clinics</span><span class="ticks" aria-label="Layers built: service and app"><i></i><i></i><i class="on"></i><i class="on"></i></span></div>
+      <article class="case"><div class="sector"><span class="label">In the lab: customs</span><span class="ticks" aria-label="Layers built: input, logic with AI, service and app"><i class="on"></i><i class="on ai"></i><i class="on"></i><i class="on"></i></span></div>
+        <h3>Import declarations, read by a model and prepared for filing</h3><p>Extraction of the declaration's fields by a model, a review screen for the few a person should check, and the AWS infrastructure under it, written as code.</p></article>
+      <article class="case"><div class="sector"><span class="label">In the lab: veterinary clinics</span><span class="ticks" aria-label="Layers built: logic, service and app"><i></i><i class="on"></i><i class="on"></i><i class="on"></i></span></div>
         <h3>One platform for many clinics, each with its own plan</h3><p>A serverless backend where every clinic keeps its data apart, switches modules on by plan, and its staff sign in to their own clinic.</p></article>
-      <article class="case"><div class="sector"><span class="label">In the lab: neighbourhood shops</span><span class="ticks" aria-label="Layers built: service and app"><i></i><i></i><i class="on"></i><i class="on"></i></span></div>
+      <article class="case"><div class="sector"><span class="label">In the lab: neighbourhood shops</span><span class="ticks" aria-label="Layers built: logic, service and app"><i></i><i class="on"></i><i class="on"></i><i class="on"></i></span></div>
         <h3>A till for corner shops</h3><p>Selling, giving change and keeping stock on a cheap tablet by the door, for owners who have never used a point-of-sale system.</p></article>
-      <article class="case"><div class="sector"><span class="label">In the lab: investing</span><span class="ticks" aria-label="Layers built: input, service and app"><i class="on"></i><i></i><i class="on"></i><i class="on"></i></span></div>
+      <article class="case"><div class="sector"><span class="label">In the lab: investing</span><span class="ticks" aria-label="Layers built: input, logic, service and app"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span></div>
         <h3>A valuation tool that lays out each company on one sheet</h3><p>Financial statements pulled in and normalised, the valuation computed, and every company set on one page an investor can read in a minute.</p></article>
     </div>
   </div>
@@ -292,7 +292,7 @@ footer{border-top:1px solid var(--line);padding:var(--space-6) 0 var(--space-7);
       <div><strong>We measure before we ship.</strong><p>Every model gets a test set built from your real cases. You see the score, and the cases it gets wrong, before anyone relies on it.</p></div>
       <div><strong>Your data stays yours.</strong><p>Models run in your cloud account, or through providers under your own contract. Nothing trains on your data unless you decide it should.</p></div>
       <div><strong>If a rule does the job, we'll write the rule.</strong><p>Not every problem needs a model. We'll tell you which parts do, and build the rest the boring, reliable way.</p></div>
-      <div><strong>A person stays in the loop where it matters.</strong><p>When the model isn't sure, it says so and hands the case to someone on your team, like the two fields in the declaration above.</p></div>
+      <div><strong>A person stays in the loop where it matters.</strong><p>When the model isn't sure, it says so and hands the case to someone on your team, like the fields it could not read with confidence.</p></div>
     </div>
   </div>
 </section>
