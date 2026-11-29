@@ -6,7 +6,7 @@ written as production-grade static HTML, so the build is a direct port to `index
 
 ## 1. Feature intent
 - **Job**: a technical buyer or founder understands what AbstraX Lab builds (AI, services, apps,
-  data), sees it is real (one platform in production, products in the lab, a named person since
+  data), sees it is real (one platform in production, products in the lab, a company building since
   2013), understands the engagement, and writes an email.
 - **Entry**: a link (LinkedIn, GitHub, a referral), a search for the name. Sceptical, comparing studios.
 - **Done**: the visitor's mail app is open with the prefilled template, or the address is copied.
@@ -58,7 +58,7 @@ Primary action: **Describe your problem**.
 - Services: SectionHead · Row×5 (numeral, h3, body, stack line); row 02 = AI (jewel, tint)
 - AI: h2 with jewel · UsesList×5 · Tenet×4
 - Work: SectionHead · TicksLegend · ShippedCase (Skulyma + "Visit skulyma.com") · LabCase×4 (label, ticks, h3, body)
-- Process: SectionHead (names Mariano Cornejo, GitHub link) · Step×4
+- Process: SectionHead (same team from first call to last deploy) · Step×4
 - Since: h2 · paragraph · tool line
 - Contact: h2 · PrimaryButton · MailLine · checklist×3
 - Footer: © · nav · email
@@ -102,10 +102,9 @@ email wraps on its own line at 390.
   strip, six emoji cards, tech-logo grid, contact form (it was the current site).
 - The stack shows the whole-system claim instead of stating it; services read as layers of one
   system, so AI is the centre, not one card of six.
-- Proof is honest: one live platform with a link, lab products labelled as such, a named engineer
-  and GitHub, instead of "100% satisfaction" and "Fortune 500 standards".
+- Proof is honest: one live platform with a link, lab products labelled as such, a company building since 2013, instead of "100% satisfaction" and "Fortune 500 standards".
 - Contact costs one tap from anywhere and never depends on a mail client.
 
 **What this improves over the current**: broken mailto form → prefilled mailto + copyable address;
-9 screenfuls to contact → 1 tap; unattributable stats and fake logos → named person, live product;
+9 screenfuls to contact → 1 tap; unattributable stats and fake logos → a dated company, live product;
 AI one-of-six → the centre layer with its own section.

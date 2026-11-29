@@ -45,9 +45,12 @@ Mode: FOUNDATION (none existed). Every token marked `derived` unless stated. Boa
   workshop — a watchmaker's bench under a lamp — and feel engineered, hushed, warm-metal, exact.*
   Never taken for: an offshore outsourcing body-shop · a crypto/web3 launch · a SaaS product landing ·
   a law firm. Sits in the *precision workshop* part of the range: premium price, few clients.
-- **Statement**: "Bring the messy part. One senior engineer takes it apart and builds the whole
-  system back — the AI, the service and the app — and you talk to the person who builds it."
-  (Owner, 2026-11-28: no clients yet; the only public product is Skulyma. Copy never implies clients.)
+- **Statement**: "Bring the messy part. A software company takes it apart and builds the whole
+  system back — the data, the service, the app, and AI where it pays off — and you talk to the team
+  that builds it."
+  (Owner, 2026-11-28: no clients yet; the only public product is Skulyma. Copy never implies clients.
+  Owner, 2026-11-29: AbstraX Lab is a software COMPANY, not one person; AI-powered software is one
+  of the kinds it builds, not the whole offer. No founder name, portrait or personal GitHub on the page.)
   Evidence: the current copy's own words ("transforming abstract concepts", "personal attention of a
   boutique"); the name (*abstraction*); 13 years across iOS, web, backend, cloud and AI.
   **What shows it**: a change. A real messy input (a scanned import declaration) comes apart into
